@@ -1,0 +1,17 @@
+Running as unit: myworkflow-heavy.scope; invocation ID: 9e3ba9d8e319443f9043104ffaddd0b0
+CPU 200000/100000 memory 6442450944 swap 0 start_temp_mC 63000
+ZIP: 13 confined paths, no symlinks/special files/duplicates; CRC checked while extracting
+SHA256SUMS OK b736d74b50a1a6f166a41bc97775a445acb813f681a0bcb11a55559ded9534b7  fqapp-source.tar.zst
+SHA256SUMS OK 68d3807de20c73dd43e2e8f6813513713757bea5404dd4564307f7276b0d29fa  fqapp-bundle.tar.zst
+SHA256SUMS OK 83cd45bcd1fb4c4119969f2bccafcc1a69d3a5b7b0c24c96110a19a33a2f9da5  fqapp-1.0.205-1-x86_64.pkg.tar.zst
+SHA256SUMS OK 1e8db11c83ef6f5f408f06863c5ef1bd9f8d27d218e42f2cfaa5806b3c408595  build-manifest.txt
+fqapp-source.tar.zst: 1912 paths checked; confined paths/links, no special files or duplicate paths
+fqapp-bundle.tar.zst: 228 paths checked; confined paths/links, no special files or duplicate paths
+fqapp-1.0.205-1-x86_64.pkg.tar.zst: 232 paths checked; confined paths/links, no special files or duplicate paths
+git archive frozen commit: 1912 paths checked; confined paths/links, no special files or duplicate paths
+ALL SOURCE CONTENT/MODES/LINKS match git archive 8e4571ad6f318d3aa9cac61130197380559da1c0; 1912 entries
+Package inventory: no .INSTALL or packaged hooks, service units, or desktop autostart entries
+Package marker/manifest bound to frozen commit/tree; 172 bundle payload entries match package
+Actual version=1.0.205-1, arch=x86_64; dependencies match frozen recipe
+A0-META + A0-CONTENT VERIFIED; content-verification.json saved
+command_exit=0
