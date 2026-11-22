@@ -12,3 +12,5 @@ A1-READ **unable-to-verify**。本轮只探测 GUI 自动化前提。当前会�
 未启动产品，未打开 GTK chooser，未导入合成 TXT，未检查三章列表、第二章正文、进度、正常关窗或重开读回。无截图或 GUI 容器。候选为 `8e4571ad6f318d3aa9cac61130197380559da1c0`，不含 [PR #468](https://github.com/ch6vip/novel-sound/pull/468) 的关窗修复；本轮无关窗结果。
 
 下一步是在已有支持 Wayland 输入的会话用 [已安装镜像](../A1-INSTALL/INSTALL.md) 与全新私有 HOME/XDG/bus/keyring 启动实际 desktop 入口，导入三章合成 TXT，记录第二章、进度、普通关窗及复开读回。
+
+[Wayland 启用后的复验](RETEST.md)已确认实际桌面入口和 native Wayland 出窗，输入路由仍不可用。A1-READ 仍为 **unable-to-verify**。
