@@ -1,0 +1,20 @@
+idle=Failed to get property PlaybackStatus on interface org.mpris.MediaPlayer2.Player: The name org.mpris.MediaPlayer2.fqapp was not provided by any .service files
+t=1796067696771 status=s "Playing"
+CanControl=b true
+CanPlay=b true
+CanPause=b true
+CanSeek=b false
+CanGoNext=b false
+CanGoPrevious=b true
+Volume=d 0.5
+Rate=d 1
+Position=x 43269
+MinimumRate=d 0.25
+MaximumRate=d 4
+Metadata=a{sv} 4 "mpris:trackid" o "/org/mpris/MediaPlayer2/track/1" "mpris:length" x 0 "xesam:title" s "\347\263\273\347\273\237\346\234\227\350\257\273 \302\267 \347\254\254\344\270\211\347\253\240 \346\264\273\350\267\203\346\234\227\350\257\273\345\205\263\347\252\227" "xesam:album" s "chinese-tts-three-chapters"
+pause_rc=0 at=1796067697203
+after_pause=s "Paused"
+play_rc=0 at=1796067697810
+after_play=s "Playing"
+stop_rc=0 at=1796067699017
+after_stop=Failed to get property PlaybackStatus on interface org.mpris.MediaPlayer2.Player: The name org.mpris.MediaPlayer2.fqapp was not provided by any .service files

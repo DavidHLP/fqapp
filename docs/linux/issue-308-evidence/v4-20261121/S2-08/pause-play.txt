@@ -1,0 +1,21 @@
+[Mon Nov 30 19:41:36 2026 : 611436] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:36 2026 : 614082] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:36 2026 : 614287] speechd:     25:DATA:|SET SELF LANGUAGE zh
+[Mon Nov 30 19:41:36 2026 : 725710] speechd:     25:DATA:|SET SELF SYNTHESIS_VOICE Chinese (Mandarin, latin as English)
+[Mon Nov 30 19:41:36 2026 : 726507] speechd:     25:DATA:|SET SELF RATE 0
+[Mon Nov 30 19:41:36 2026 : 736618] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:36 2026 : 736872] speechd:     25:DATA:|SET SELF PRIORITY TEXT
+[Mon Nov 30 19:41:36 2026 : 737423] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:41:36 2026 : 739976] speechd:    Removing client settings for uid 1
+[Mon Nov 30 19:41:36 2026 : 740264] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:41:36 2026 : 776843] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:41:37 2026 : 204013] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:37 2026 : 817118] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:37 2026 : 817360] speechd:     25:DATA:|SET SELF PRIORITY TEXT
+[Mon Nov 30 19:41:37 2026 : 981409] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:41:37 2026 : 981647] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:41:38 2026 : 11074] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:41:39 2026 : 18577] speechd:     25:DATA:|CANCEL SELF
+[Mon Nov 30 19:41:39 2026 : 19361] speechd:    Removing client on fd 25
+[Mon Nov 30 19:41:39 2026 : 19371] speechd:    Removing client from the fd->uid table.
+[Mon Nov 30 19:41:39 2026 : 19387] speechd:    Connection closed

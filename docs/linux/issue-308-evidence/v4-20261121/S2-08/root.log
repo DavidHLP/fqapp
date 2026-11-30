@@ -1,0 +1,7 @@
+Identity=s "fqapp"
+DesktopEntry=Failed to get property DesktopEntry on interface org.mpris.MediaPlayer2: No such property “DesktopEntry”
+CanRaise=b false
+CanQuit=b false
+HasTrackList=b false
+SupportedUriSchemes=as 0
+SupportedMimeTypes=as 0

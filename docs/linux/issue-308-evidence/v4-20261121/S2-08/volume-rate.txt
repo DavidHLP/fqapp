@@ -1,0 +1,3 @@
+[Mon Nov 30 19:43:25 2026 : 666705] speechd:     25:DATA:|SET SELF RATE 0
+[Mon Nov 30 19:43:25 2026 : 728933] speechd:     25:DATA:|SET SELF VOLUME -50
+[Mon Nov 30 19:43:26 2026 : 43069] speechd:     25:DATA:|SET SELF RATE 29
