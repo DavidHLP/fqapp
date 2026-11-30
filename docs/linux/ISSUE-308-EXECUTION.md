@@ -17,9 +17,10 @@
 | S2-06 GTK 备份/日志导出 | **部分 verified** | 真实 GTK 备份导出/恢复、覆盖取消/确认、无效/截断 JSON、读取权限失败、只读目录写入失败；日志 TXT 315 条导出、取消、覆盖、写入失败。成功恢复为空备份；另以合成可移植记录验证非空合并（A 33% 保留、B 50% 新增、重复导入 0 新增、同 profile 重启读回）；真实冲突/tombstone、本地书籍合并与按书 TXT/AI 资产导出未覆盖。[S2-06](issue-308-evidence/v4-20261121/S2-06/S2-06.md) · [合并增量](issue-308-evidence/v4-20261121/S2-06/merge/MERGE.md) |
 | S2-02 第二实例 | **verified（限同 HOME 拒绝）** | 同 HOME/bus/display 再启动 `rc=23`（56 ms），stderr 为 writer lock；未创建窗口，第一实例存活，26/26 加密箱 SHA256 不变，书架 A 33%/B 50%；第一实例关闭 `exit 0`。[S2-02](issue-308-evidence/v4-20261121/S2-02/second-instance/SECOND-INSTANCE.md) |
 | S3-08 Secret Service 缺失/恢复 | **部分 verified** | 无 `org.freedesktop.secrets` 时应用拒绝进入首页、未创建 Hive，日志 `libsecret_error: Failed to unlock the keyring`；同 bus 启动空密码 keyring 后同一 PID 重试成功，生成 12 个 `*_enc.hive`；同 profile 重启进入首页、空书架，最终 26 个 `*_enc.hive`、0 个未加密 `.hive`。错误密钥场景：fresh keyring 启动拒绝进入首页，26/26 加密箱 SHA256 不变、0 明文、0 quarantine；换回原 keyring 后同一 PID 重试仍失败，重启读回 A 33%/B 50%。未覆盖锁定 keyring、错误密码、真实用户 keyring、并发与物理桌面。[S3-08](issue-308-evidence/v4-20261121/S3-08/S3-08.md) · [错误密钥](issue-308-evidence/v4-20261121/S3-08/wrong-key/WRONG-KEY.md) |
+| S3-08 恢复中断 | **verified（单次中断）** | 100 收藏/9000 进度合成备份，历史首次写入后 `SIGKILL` `exit 137`；同 profile 重启正常，26 加密箱、0 明文、0 quarantine；重试新增 0 收藏、8910 进度、0 已看，保留 190；导出 102/9002 无重复，A 33%/B 50% 不变。[RECOVERY](issue-308-evidence/v4-20261121/S3-08/recovery-interruption/RECOVERY.md) |
 | S3-01 SIGTERM/SIGKILL | **verified（启动安全）** | `SIGTERM` `exit -15`、`SIGKILL` `exit -9` 后均可同 profile 启动并读回第三章与 66.7%。异常终止不等于优雅关闭；无活跃下载/TTS/恢复任务。[SIGTERM-SIGKILL](issue-308-evidence/v4-20261121/S3-01/SIGTERM-SIGKILL.md) |
 
-[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，未合并。A1-READ、F1、A4、S2-08 私有 MPRIS 协议、S2-06 部分路径、S3-01 信号启动安全、S3-08 缺失 Secret Service 恢复与 S2-02 第二实例拒绝已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验。
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，未合并。A1-READ、F1、A4、S2-08 私有 MPRIS 协议、S2-06 部分路径、S3-01 信号启动安全、S3-08 缺失 Secret Service、错误密钥与恢复中断，以及 S2-02 第二实例拒绝已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
