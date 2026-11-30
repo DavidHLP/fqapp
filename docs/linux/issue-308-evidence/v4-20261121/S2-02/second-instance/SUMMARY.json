@@ -1,0 +1,40 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "environment": {
+    "display": ":90 Xvfb/Openbox, software OpenGL",
+    "profile": "S2-06 merge profile: shelf A 33%, B 50%, 26 encrypted boxes"
+  },
+  "first_instance": {
+    "pid": 26093,
+    "window": 4194308,
+    "writer_lock": {"mode": "0600", "owner": "acceptance:acceptance"}
+  },
+  "second_instance": {
+    "exit_code": 23,
+    "duration_ms": 56,
+    "stderr": "fqapp: cannot acquire writer lock (another instance or permission error)",
+    "created_window": false
+  },
+  "after_second": {
+    "first_instance_alive": true,
+    "fqapp_windows": 1,
+    "encrypted_boxes": 26,
+    "unchanged_boxes": 26,
+    "shelf_progress": {"700001": 0.33, "700002": 0.5}
+  },
+  "close": {
+    "first_instance_exit": 0,
+    "remaining_fqapp_in_test_env": 0
+  },
+  "boundaries": [
+    "same HOME and display only",
+    "second instance exits before opening Hive; no concurrent-write proof",
+    "permission-error branch not reproduced separately",
+    "isolated X11 only; physical desktop not covered"
+  ]
+}

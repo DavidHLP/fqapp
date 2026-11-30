@@ -1,0 +1,1 @@
+/task/private/s3-08b/home/.local/share/fqapp/.writer.lock 0 600 acceptance:acceptance
