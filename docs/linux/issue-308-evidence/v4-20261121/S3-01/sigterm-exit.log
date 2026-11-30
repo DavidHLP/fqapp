@@ -1,0 +1,15 @@
+gtk-launch 0
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+
+** (com.fqapp.fqapp:5290): WARNING **: 19:26:23.825: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+WARNING: Glycin running without sandbox. Bubblewrap (bwrap) doesn't work in the environment.
+
+(com.fqapp.fqapp:5290): Gtk-CRITICAL **: 19:58:00.617: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+
+(com.fqapp.fqapp:5290): Gtk-CRITICAL **: 19:58:00.623: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+
+(com.fqapp.fqapp:5290): Gtk-CRITICAL **: 19:58:33.350: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+
+(com.fqapp.fqapp:5290): Gtk-CRITICAL **: 20:08:43.088: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+child 5290 exit -15

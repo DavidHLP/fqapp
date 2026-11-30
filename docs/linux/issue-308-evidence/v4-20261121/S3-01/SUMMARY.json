@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "sigterm": {
+    "pid": 5290,
+    "exit": -15,
+    "restarted_pid": 17161,
+    "shelf": "第3章 · 共3章",
+    "readback": "第三章 全书 66.7%"
+  },
+  "sigkill": {
+    "pid": 17161,
+    "exit": -9,
+    "restarted_pid": 17509,
+    "shelf": "第3章 · 共3章",
+    "readback": "第三章 全书 66.7%"
+  }
+}
