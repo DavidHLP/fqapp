@@ -1,0 +1,6 @@
+gtk-launch 0
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+
+** (com.fqapp.fqapp:2131): WARNING **: 18:30:39.107: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+child 2131 exit 0

@@ -1,0 +1,9 @@
+gtk-launch 0
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+
+** (com.fqapp.fqapp:56): WARNING **: 18:29:30.606: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+
+** (com.fqapp.fqapp:56): WARNING **: 18:29:30.762: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+WARNING: Glycin running without sandbox. Bubblewrap (bwrap) doesn't work in the environment.
+child 56 exit 0

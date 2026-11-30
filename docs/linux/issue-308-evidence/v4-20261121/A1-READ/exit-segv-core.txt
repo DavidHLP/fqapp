@@ -1,0 +1,28 @@
+           PID: 2659972 (fqapp)
+           TID: 2660020 (io.flutter.rast)
+           UID: 1000 (david)
+           GID: 1000 (david)
+        Signal: 11 (SEGV) si_code: SEGV_MAPERR
+     Timestamp: Mon 2026-11-30 09:51:34 PST
+  Command Line: /usr/lib/fqapp/fqapp
+    Executable: /usr/lib/fqapp/fqapp
+ Control Group: /system.slice/docker-1c3a57045624c5f02ba124222b76a71a8aead790345f2bf5eee2a0c7bccd79c7.scope
+          Unit: docker-1c3a57045624c5f02ba124222b76a71a8aead790345f2bf5eee2a0c7bccd79c7.scope
+         Slice: system.slice
+       Boot ID: 271c4afb0b6f4f798c6bd30dfc2e544d
+    Machine ID: d806ec6284e34ceebbd64b7ed63c841f
+      Hostname: 1c3a57045624
+       Storage: /var/lib/systemd/coredump/core.fqapp.1000.271c4afb0b6f4f798c6bd30dfc2e544d.2659972.1796061094000000.zst (present)
+  Size on Disk: 31M
+       Message: Process 2659972 (fqapp) of user 1000 dumped core.
+                
+                Module [dso] without build-id.
+                Stack trace of thread 250:
+                #0  0x00007f96a0f477b9 n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0x5cb7b9)
+                #1  0x00007f96a0a77202 n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0xfb202)
+                #2  0x00007f96a0dbf93d n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0x44393d)
+                #3  0x00007f96a0dc658d n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0x44a58d)
+                #4  0x00007f96a0dc115d n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0x44515d)
+                #5  0x00007f96a0dc1495 n/a (/usr/lib/libgallium-26.2.6-arch1.1.so + 0x445495)
+                #6  0x00007f96cbee9991 n/a (/usr/lib/fqapp/lib/libflutter_linux_gtk.so + 0x52d991)
+                ELF object binary architecture: AMD x86-64
