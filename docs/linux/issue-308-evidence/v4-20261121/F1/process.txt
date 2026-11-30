@@ -1,0 +1,10 @@
+    PID                  STARTED     ELAPSED CMD
+     73 Mon Nov 30 18:48:08 2026       27:28 /usr/lib/fqapp/fqapp
+---
+/usr/lib/fqapp/fqapp
+---
+fqapp 1.0.207-1
+---
+bef26bcdc7157829311fb50155c21bc8f0fea95865984eb02e756d0c2bfee03b  /usr/lib/fqapp/fqapp
+0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9  /usr/lib/fqapp/lib/libapp.so
+---

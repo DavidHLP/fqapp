@@ -1,0 +1,36 @@
+[Mon Nov 30 19:02:52 2026 : 243809] speechd: Speech Dispatcher started and waiting for clients ...
+[Mon Nov 30 19:10:09 2026 : 860885] speechd:    Adding client on fd 25
+[Mon Nov 30 19:10:09 2026 : 860911] speechd:    Data structures for client on fd 25 created
+---
+[Mon Nov 30 19:14:13 2026 : 958518] speechd:    Removing client on fd 25
+[Mon Nov 30 19:14:13 2026 : 958525] speechd:    Removing client from the fd->uid table.
+[Mon Nov 30 19:14:13 2026 : 965379] speechd:    Adding client on fd 25
+[Mon Nov 30 19:14:14 2026 : 103900] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 103962] speechd:    Removing client settings for uid 3
+[Mon Nov 30 19:14:14 2026 : 104212] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 118901] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 119563] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 120001] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 153031] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 154270] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 154568] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 177686] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 178125] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 178407] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 204910] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 205877] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 206066] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 221422] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 221627] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 222048] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 254079] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 255540] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 256104] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 278481] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 279790] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 280405] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:14:14 2026 : 314791] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:14:14 2026 : 331547] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:14:14 2026 : 331785] speechd:     Event from output module while speaking: |701 BEGIN
+---COUNT
+BEGIN=18 END=18
