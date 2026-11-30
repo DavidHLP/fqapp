@@ -14,8 +14,9 @@
 | F1 | **verified（协议级）** | 服务不可达时中文错误可见且进程存活；同一 PID 在原 socket 重连，连续 18 次 `SPEAK`/`BEGIN`/`END`，无新增 `TTS_ERROR`。ALSA `null` 静默合成，不代表可听语音。[SERVICE-RECOVERY](issue-308-evidence/v4-20261121/F1/SERVICE-RECOVERY.md) |
 | A4 | **verified（静默合成）** | 两次在 MPRIS `Playing` 且 SSIP 已 `BEGIN` 时标题栏关窗：103.2/103.7 ms 退出，`exit 0`，无 core，MPRIS/SSIP 释放；同 profile 读回第三章 66.7%。A2 人耳仍 unable。[ACTIVE-TTS-CLOSE](issue-308-evidence/v4-20261121/A4/ACTIVE-TTS-CLOSE.md) |
 | S2-08 MPRIS 协议 | **verified（静默合成）** | 私有 bus 定位 owner/PID；读取能力、状态、元数据、Volume/Rate；Pause/Play/Stop 与 SSIP `CANCEL`/`SPEAK`/断开对应，Volume 0.25→`-50`、Rate 1.5→`29`。全局媒体键未验。[MPRIS-PROTOCOL](issue-308-evidence/v4-20261121/S2-08/MPRIS-PROTOCOL.md) |
+| S2-06 GTK 备份/日志导出 | **部分 verified** | 真实 GTK 备份导出/恢复、覆盖取消/确认、无效/截断 JSON、读取权限失败、只读目录写入失败；日志 TXT 315 条导出、取消、覆盖、写入失败。成功恢复为空备份；非空合并与按书 TXT/AI 资产导出未覆盖。[S2-06](issue-308-evidence/v4-20261121/S2-06/S2-06.md) |
 
-[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，无评审，未合并。A1-READ、F1、A4 与 S2-08 私有 MPRIS 协议已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验。
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，未合并。A1-READ、F1、A4、S2-08 私有 MPRIS 协议与 S2-06 部分路径已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
