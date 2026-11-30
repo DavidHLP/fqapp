@@ -1,0 +1,10 @@
+GNOME_KEYRING_CONTROL=/task/private/runtime/keyring
+** Message: 21:45:11.558: failed to unlock login keyring on startup
+
+** (gnome-keyring-daemon:920): WARNING **: 21:45:33.151: couldn't create system prompt: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.gnome.keyring.SystemPrompter exited with status 1
+
+** (gnome-keyring-daemon:920): WARNING **: 21:45:33.172: couldn't create system prompt: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.gnome.keyring.SystemPrompter exited with status 1
+
+** (gnome-keyring-daemon:920): WARNING **: 21:45:33.202: couldn't create system prompt: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.gnome.keyring.SystemPrompter exited with status 1
+
+** (gnome-keyring-daemon:920): WARNING **: 21:45:33.214: couldn't create system prompt: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.gnome.keyring.SystemPrompter exited with status 1

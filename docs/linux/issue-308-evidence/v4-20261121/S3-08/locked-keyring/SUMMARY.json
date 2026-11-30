@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63d4127ad15ce2c9178af31b03bb2438a3",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "environment": {
+    "container": "fqapp-308-s308lock",
+    "image": "sha256:645629bd9cb7368118edca0dafe8acd93e0d70775aa9eec89547ac19fc718e53",
+    "network": "none",
+    "capabilities": "drop ALL, add CHOWN",
+    "display": "Xvfb :88 1000x850x24 + Openbox, GTK X11, software GL"
+  },
+  "keyring": {
+    "password": "non-empty, value not recorded",
+    "file": "/task/private/data/keyrings/login.keyring",
+    "file_size": 1366
+  },
+  "baseline": {
+    "encrypted_boxes": 28,
+    "plaintext_boxes": 0,
+    "shelf": "第2章 · 共3章",
+    "reader": "第二章, 全书 33.3%",
+    "close": "child 347 exit 0"
+  },
+  "wrong_password_start": {
+    "daemon_log": "failed to unlock login keyring on startup",
+    "collection_locked": true,
+    "app": "无法读取本地数据 / 请检查设备可用空间后重试",
+    "libsecret_errors": 2,
+    "hives_unchanged": "28/28 OK",
+    "plaintext_boxes": 0,
+    "quarantine": 0,
+    "close": "child 946 exit 0"
+  },
+  "same_pid_retry_after_restore": {
+    "observed": "error page remained, no new libsecret log line",
+    "judgement": "inconclusive"
+  },
+  "recovery_new_process": {
+    "shelf": "2/3, 第2章 · 共3章",
+    "reader": "第二章, 全书 33.3%",
+    "encrypted_boxes": 28,
+    "plaintext_boxes": 0,
+    "quarantine": 0,
+    "close": "child 1315 exit 0"
+  },
+  "conclusion": {
+    "s3_08_locked_or_wrong_password": "partial verified",
+    "s3_08_overall": "partial",
+    "issue_308": "OPEN"
+  }
+}
