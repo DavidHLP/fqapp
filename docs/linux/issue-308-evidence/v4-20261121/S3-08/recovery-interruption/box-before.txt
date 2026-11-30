@@ -1,0 +1,2 @@
+608 /task/private/s3-08c/home/history_enc.hive
+636 /task/private/s3-08c/home/shelf_enc.hive

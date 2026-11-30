@@ -1,0 +1,2 @@
+history grew 608 -> 16928 at 4ms
+killed pid 26313

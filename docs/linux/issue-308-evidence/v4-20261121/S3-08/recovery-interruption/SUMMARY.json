@@ -1,0 +1,49 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "input": {
+    "file": "backup-big.json",
+    "shelf": 100,
+    "history": 9000,
+    "watched_episodes": 0
+  },
+  "interrupt": {
+    "pid": 26313,
+    "signal": "SIGKILL",
+    "exit_code": 137,
+    "history_growth": "608 -> 16928 bytes at 4 ms",
+    "killed_after_growth_ms": 50
+  },
+  "restart": {
+    "pid": 28307,
+    "loaded": true,
+    "encrypted_boxes": 26,
+    "plaintext_hive": 0,
+    "unreadable_quarantine": 0
+  },
+  "retry": {
+    "preview": {"shelf": 100, "history": 9000, "episodes": 0},
+    "result": {"shelf": 0, "history": 8910, "episodes": 0, "retained": 190}
+  },
+  "export_after_retry": {
+    "file": "after-retry-export.json",
+    "sha256": "7212f887b1810fe27ddc2b63af966d4fab72b2608a4010f7a70bac41e64cb566",
+    "shelf": 102,
+    "unique_shelf": 102,
+    "history": 9002,
+    "unique_history": 9002,
+    "watched_episodes": 3,
+    "progress": {"700001": 0.333, "700002": 0.5}
+  },
+  "close": {"exit": 0},
+  "boundaries": [
+    "one SIGKILL after the first history growth; other stages not interrupted",
+    "SIGKILL is not a graceful exit; no transactional-atomicity claim",
+    "no power loss, disk-full, concurrent writer or permission fault",
+    "synthetic records and empty-password keyring; no physical desktop"
+  ]
+}

@@ -1,0 +1,141 @@
+
+(com.fqapp.fqapp:28307): atspi-WARNING **: 21:06:46.658: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+
+(com.fqapp.fqapp:28307): Atk-CRITICAL **: 21:06:46.704: atk_socket_embed: assertion 'plug_id != NULL' failed
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+
+** (com.fqapp.fqapp:28307): WARNING **: 21:06:46.945: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+WARNING: Glycin running without sandbox. Bubblewrap (bwrap) doesn't work in the environment.
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.430: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.466: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.494: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.525: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.555: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.584: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.601: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.621: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.644: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.661: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.688: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.704: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:20.721: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:21.951: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): Gtk-CRITICAL **: 21:10:21.960: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+
+(com.fqapp.fqapp:28307): Gtk-CRITICAL **: 21:10:21.966: gtk_widget_event: assertion 'WIDGET_REALIZED_FOR_EVENT (widget, event)' failed
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:21.995: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.014: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.030: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.053: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.063: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.080: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.099: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.113: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.130: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.146: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.168: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.178: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.213: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.227: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.251: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.624: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.648: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.672: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.696: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.721: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.745: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.768: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.792: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.816: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.840: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:22.863: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:23.029: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:23.112: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:23.279: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:10:23.279: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.574: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.620: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.626: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.645: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.669: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.697: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.723: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.749: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.771: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.797: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.822: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.847: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:12:43.873: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.408: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.435: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.461: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.643: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.721: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.906: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
+
+(com.fqapp.fqapp:28307): dconf-WARNING **: 21:13:15.906: failed to commit changes to dconf: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name ca.desrt.dconf was not provided by any .service files
