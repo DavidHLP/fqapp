@@ -1,0 +1,10 @@
+[Mon Nov 30 19:25:55 2026 : 658648] speechd:    Adding client on fd 25
+[Mon Nov 30 19:25:55 2026 : 791252] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:25:55 2026 : 791290] speechd:    Removing client settings for uid 7
+[Mon Nov 30 19:25:55 2026 : 791466] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:25:55 2026 : 821535] speechd:     Event from output module while speaking: |702 END
+[Mon Nov 30 19:25:55 2026 : 822329] speechd:     Command sent to output module: |SPEAK
+[Mon Nov 30 19:25:55 2026 : 822671] speechd:     Event from output module while speaking: |701 BEGIN
+[Mon Nov 30 19:25:55 2026 : 846868] speechd:    Removing client on fd 25
+[Mon Nov 30 19:25:55 2026 : 846872] speechd:    Removing client from the fd->uid table.
+[Mon Nov 30 19:25:55 2026 : 846879] speechd:    Connection closed

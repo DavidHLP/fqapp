@@ -1,0 +1,4 @@
+mpris:
+Failed to get credentials: No such device or address
+ss:
+u_str LISTEN 0      50     /task/private/runtime/speech-dispatcher/speechd.sock 12688725            * 0        users:(("speech-dispatch",pid=1270,fd=19))

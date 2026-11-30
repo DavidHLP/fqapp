@@ -1,0 +1,4 @@
+** (com.fqapp.fqapp:3663): WARNING **: 19:21:56.104: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+child 3663 exit 0
+** (com.fqapp.fqapp:4882): WARNING **: 19:24:26.931: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
+child 4882 exit 0

@@ -1,0 +1,5 @@
+PID=3663
+Comm=fqapp
+Exe=/usr/lib/fqapp/fqapp
+UniqueName=:1.35
+1796066615208 s "Playing"
