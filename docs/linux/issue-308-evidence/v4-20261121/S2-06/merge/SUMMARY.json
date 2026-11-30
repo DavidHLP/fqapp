@@ -1,0 +1,61 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "environment": {
+    "display": ":90 Xvfb/Openbox, software OpenGL, isolated HOME/XDG/bus/keyring",
+    "record_kind": "synthetic portable records; no real user data"
+  },
+  "inputs": {
+    "backup-A.json": {
+      "sha256": "88fa52febfcae4c3ad1d00c068136aa3b76fc68dadad5957d6ff0aecaeddc1d4",
+      "version": 1,
+      "shelf": 1,
+      "history": 1,
+      "watched_episodes": 2
+    },
+    "backup-B.json": {
+      "sha256": "a6b32c88b88c72d8a4b597abe0d16799e7081d079f417d73b524183ffefb38ca",
+      "version": 1,
+      "shelf": 1,
+      "history": 2,
+      "watched_episodes": 2
+    }
+  },
+  "restore_a": {
+    "preview": {"shelf": 1, "history": 1, "episodes": 2},
+    "result": {"shelf": 1, "history": 1, "episodes": 2, "retained": 0},
+    "shelf_progress": {"700001": 0.33}
+  },
+  "restore_b": {
+    "preview": {"shelf": 1, "history": 2, "episodes": 2},
+    "result": {"shelf": 1, "history": 1, "episodes": 1, "retained": 1},
+    "shelf_progress": {"700001": 0.33, "700002": 0.5}
+  },
+  "export_after_merge": {
+    "file": "after-merge.json",
+    "sha256": "653959a29469b2cb91da7c144b0f6382ea4ef0f4dcc8104d5831492cabdb1f93",
+    "format": "fqapp.library-backup",
+    "version": 2,
+    "shelf_ids": ["700002", "700001"],
+    "history_progress": {"700002": 0.5, "700001": 0.333},
+    "watched_episodes": ["1", "2", "3"]
+  },
+  "repeat_import_b": {
+    "result": {"shelf": 0, "history": 0, "episodes": 0, "retained": 3}
+  },
+  "restart": {
+    "pid": 24967,
+    "shelf_progress": {"700001": 0.33, "700002": 0.5},
+    "close_exit": 0
+  },
+  "boundaries": [
+    "synthetic portable records, not a real Fanqie/Shuqi shelf",
+    "no cross-device transport, WebDAV sync, real conflict or tombstone",
+    "local imported books are excluded from portable backups by design",
+    "no per-book TXT, AI asset export or physical desktop"
+  ]
+}

@@ -49,9 +49,14 @@
     "log export write failure"
   ],
   "not_verified": [
-    "non-empty backup restore or merge conflict behavior",
+    "real-user-data merge conflict or tombstone behavior (synthetic non-empty merge covered in merge/)",
     "per-book TXT export",
     "AI asset export",
     "physical desktop or audio"
-  ]
+  ],
+  "later_verified": {
+    "date": "2026-11-30",
+    "scope": "synthetic non-empty merge, repeat import and restart",
+    "evidence": "merge/MERGE.md"
+  }
 }

@@ -1,0 +1,48 @@
+{
+ "format": "fqapp.library-backup",
+ "version": 1,
+ "createdAt": 1796070600000,
+ "shelf": [
+  {
+   "id": "700001",
+   "kind": "book",
+   "title": "合并验证书A",
+   "cover": "",
+   "author": "作者1",
+   "badge": "",
+   "ep": "",
+   "intro": "合并验证用合成记录",
+   "categories": [
+    "测试"
+   ],
+   "addedAt": 1796070600000
+  }
+ ],
+ "history": [
+  {
+   "id": "700001",
+   "kind": "book",
+   "title": "合并验证书A",
+   "cover": "",
+   "author": "作者1",
+   "badge": "",
+   "ep": "",
+   "bookId": "700001",
+   "chapterId": "1",
+   "chapterTitle": "第一章",
+   "position": 0.333,
+   "progress": 0.333,
+   "time": 1796070600000
+  }
+ ],
+ "watched": [
+  {
+   "id": "900001",
+   "episodes": {
+    "1": 1796070600000,
+    "2": 1796070600000
+   }
+  }
+ ],
+ "excludedLocalRecords": 0
+}
