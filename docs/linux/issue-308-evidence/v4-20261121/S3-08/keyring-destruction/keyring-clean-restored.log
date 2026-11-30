@@ -1,0 +1,7 @@
+GNOME_KEYRING_CONTROL=/task/private/runtime/keyring
+
+** (gnome-keyring-daemon:9939): WARNING **: 22:25:37.693: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:9939): WARNING **: 22:25:37.696: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:9939): WARNING **: 22:25:37.698: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered

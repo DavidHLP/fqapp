@@ -1,0 +1,12 @@
+GNOME_KEYRING_CONTROL=/task/private/runtime/keyring
+** Message: 22:26:48.094: keyring was in an invalid or unrecognized format: /task/private/data/keyrings/login.keyring
+
+** (gnome-keyring-daemon:11528): WARNING **: 22:26:49.314: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:11528): WARNING **: 22:26:49.393: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:11528): WARNING **: 22:26:49.395: asked to register item /org/freedesktop/secrets/collection/login/2, but it's already registered
+
+** (gnome-keyring-daemon:11528): WARNING **: 22:26:49.397: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:11528): WARNING **: 22:26:49.399: asked to register item /org/freedesktop/secrets/collection/login/3, but it's already registered

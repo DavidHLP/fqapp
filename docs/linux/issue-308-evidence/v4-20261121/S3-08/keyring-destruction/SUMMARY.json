@@ -1,0 +1,50 @@
+{
+  "issue": 308,
+  "task": "S3-08-keyring-destruction",
+  "date": "2026-11-30",
+  "verdict": "verified",
+  "scope": "isolated X11, synthetic password keyring",
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256_prefix": "0bbcf6f4"
+  },
+  "environment": {
+    "container": "fqapp-308-s308lock",
+    "image": "sha256:645629bd9cb7368118edca0dafe8acd93e0d70775aa9eec89547ac19fc718e53",
+    "display": "Xvfb :88 + Openbox",
+    "network": "none",
+    "keyring": "private non-empty-password test keyring"
+  },
+  "baseline": {
+    "encrypted_boxes": 28,
+    "manifest": "s308-clean-before.sha256",
+    "recovery_manifest": "s308-clean-b1.sha256"
+  },
+  "deleted_keyring": {
+    "fail_closed": true,
+    "encrypted_boxes_unchanged": "28/28",
+    "plaintext_boxes": 0,
+    "unreadable_files": 0,
+    "close_exit": 0,
+    "restore_readback": "shelf 2/3, chapter 2, 33.3%",
+    "restore_close_exit": 0
+  },
+  "corrupt_keyring": {
+    "fail_closed": true,
+    "encrypted_boxes_unchanged": "28/28",
+    "plaintext_boxes": 0,
+    "unreadable_files": 0,
+    "close_exit": 0,
+    "restore_readback": "shelf 2/3, chapter 2, 33.3%",
+    "restore_close_exit": 0,
+    "daemon_log": "keyring was in an invalid or unrecognized format"
+  },
+  "limitations": [
+    "synthetic password keyring, not a real PAM login keyring",
+    "no interactive unlock prompt wrong-password/cancel path",
+    "no deletion/corruption during active writes",
+    "no concurrency, disk-full, physical desktop, or audio"
+  ]
+}
