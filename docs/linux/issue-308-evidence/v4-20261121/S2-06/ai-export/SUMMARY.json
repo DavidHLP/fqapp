@@ -1,0 +1,164 @@
+{
+  "issue": 308,
+  "task": "S2-06-ai-per-book-export",
+  "date": "2026-11-30",
+  "verdict": "partial verified",
+  "scope": "isolated X11, synthetic library and AI assets; no network or audio",
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9",
+    "pacman_qkk": "229 total files, 0 altered files"
+  },
+  "environment": {
+    "container": "fqapp-308-s308lock",
+    "image": "sha256:645629bd9cb7368118edca0dafe8acd93e0d70775aa9eec89547ac19fc718e53",
+    "display": "Xvfb :88 + Openbox",
+    "network": "none",
+    "keyring": "private test keyring reused by the fresh profile",
+    "data": "synthetic shelf, progress and AI records only"
+  },
+  "empty_state": {
+    "verdict": "verified",
+    "observed": "本机还没有可导出的 AI 资产",
+    "screenshot": "screenshots/01-empty-state.png"
+  },
+  "two_book_source": {
+    "sha256": "2d2eb45fba62a7f0defdf49d204315ecc3b318d1086b5829e4e62d98bf86dbe0",
+    "version": 2,
+    "shelf": 2,
+    "history": 2,
+    "watched": 0,
+    "excluded_local_records": 0,
+    "ai_format": "fqapp.ai-backup",
+    "ai_version": 1,
+    "feedback_book_ids": [
+      "s206-ai-book-a",
+      "s206-ai-book-b"
+    ],
+    "feedback_comments": [
+      "S2-06 AI export sentinel A",
+      "S2-06 AI export sentinel B"
+    ],
+    "book_prompt_ids": [
+      "s206-ai-book-a",
+      "s206-ai-book-b"
+    ],
+    "prompt_records": 0,
+    "candidate_records": 0,
+    "trial_records": 0,
+    "trial_result_records": 0,
+    "usage_records": 0,
+    "pending_records": 0,
+    "rate_records": 0
+  },
+  "exports": {
+    "a": {
+      "sha256": "234f3d67410afccf150e6679dbbe6a54fef0a796db6381d0cd19bfa733c8b036",
+      "version": 2,
+      "shelf": 102,
+      "history": 51,
+      "watched": 0,
+      "excluded_local_records": 2,
+      "ai_format": "fqapp.ai-backup",
+      "ai_version": 1,
+      "feedback_book_ids": [
+        "s206-ai-book-a"
+      ],
+      "feedback_comments": [
+        "S2-06 AI export sentinel A"
+      ],
+      "book_prompt_ids": [
+        "s206-ai-book-a"
+      ],
+      "prompt_records": 0,
+      "candidate_records": 0,
+      "trial_records": 0,
+      "trial_result_records": 0,
+      "usage_records": 0,
+      "pending_records": 0,
+      "rate_records": 0
+    },
+    "b": {
+      "sha256": "e1990a66c1dcb93d22276a504147d241dcbbbb0ddcec241dfd591b805935cd0e",
+      "version": 2,
+      "shelf": 102,
+      "history": 51,
+      "watched": 0,
+      "excluded_local_records": 2,
+      "ai_format": "fqapp.ai-backup",
+      "ai_version": 1,
+      "feedback_book_ids": [
+        "s206-ai-book-b"
+      ],
+      "feedback_comments": [
+        "S2-06 AI export sentinel B"
+      ],
+      "book_prompt_ids": [
+        "s206-ai-book-b"
+      ],
+      "prompt_records": 0,
+      "candidate_records": 0,
+      "trial_records": 0,
+      "trial_result_records": 0,
+      "usage_records": 0,
+      "pending_records": 0,
+      "rate_records": 0
+    }
+  },
+  "fresh_profile": {
+    "source": "export-a.json",
+    "preview": "102 收藏、51 进度、0 已看；2 条本地书籍记录未包含",
+    "restored": "102 收藏、51 进度、1 章反馈",
+    "per_book_ids_after_restore": [
+      "s206-ai-book-a"
+    ],
+    "screenshots": [
+      "screenshots/05-fresh-preview-a.png",
+      "screenshots/06-fresh-restored-a.png",
+      "screenshots/07-fresh-chooser-a-only.png"
+    ]
+  },
+  "book_prompt_only": {
+    "verdict": "failed",
+    "source": {
+      "file": "book-prompt-only.json",
+      "sha256": "97322c985169c6488ef68f8d8244af242747c2a4e3644f1eb2823f218b803296"
+    },
+    "restore_message": "新增 0 条收藏、0 条进度、0 集已看；0 章反馈、0 提示词、0 候选、0 试验、0 用量",
+    "per_book_ids_after_restore": [
+      "s206-ai-book-a"
+    ],
+    "missing_book_id": "s206-ai-book-c",
+    "root_cause": "AiBackupService.bookIdsWithAssets() only scans feedback, prompt history, candidates and trials; it does not scan AiSettingsStore.allBookOverrides, although capture() exports bookPrompts.",
+    "screenshots": [
+      "screenshots/08-book-prompt-only-restored.png",
+      "screenshots/09-book-prompt-only-missing.png"
+    ]
+  },
+  "closes": [
+    {
+      "profile": "original synthetic profile",
+      "exit": 0,
+      "log": "original-launch.log"
+    },
+    {
+      "profile": "fresh profile after A export restore",
+      "exit": 0,
+      "log": "fresh-profile-launch.log"
+    },
+    {
+      "profile": "fresh profile after book-prompt-only restore",
+      "exit": 0,
+      "log": "book-prompt-only-launch.log"
+    }
+  ],
+  "limitations": [
+    "isolated virtual X11/Openbox with software rendering, not a physical desktop, Wayland or GPU",
+    "synthetic assets; no real user books, AI model output, API key, network request or audio",
+    "per-book files intentionally retain the whole shelf and progress; only book-scoped AI sections were checked",
+    "usage is not filtered by bookId in capture(); this run had zero usage rows, so multi-book usage isolation is unverified",
+    "no per-book TXT export, conflict/tombstone, >16 MB split, overwrite or concurrent-write case"
+  ]
+}
