@@ -154,6 +154,7 @@
       "log": "book-prompt-only-launch.log"
     }
   ],
+  "close_note": "Main app processes exited 0. The original profile launcher also reaped child 15094 exit -9 after the main process exited; its identity was not established (the app log mentions Glycin). This is not counted as a main-process close failure.",
   "limitations": [
     "isolated virtual X11/Openbox with software rendering, not a physical desktop, Wayland or GPU",
     "synthetic assets; no real user books, AI model output, API key, network request or audio",

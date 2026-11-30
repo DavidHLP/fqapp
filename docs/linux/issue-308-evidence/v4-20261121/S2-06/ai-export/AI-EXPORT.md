@@ -40,7 +40,7 @@ A 文件中的反馈注释为 `S2-06 AI export sentinel A`，B 文件为 `S2-06 
 
 ## 5. 关闭与边界
 
-三次产品关闭（原合成 profile、A 恢复后的全新 profile、C 恢复后的全新 profile）均为 `child … exit 0`；对应日志：[original](original-launch.log)、[fresh](fresh-profile-launch.log)、[book-prompt-only](book-prompt-only-launch.log)。
+三次产品关闭的主进程（原合成 profile、A 恢复后的全新 profile、C 恢复后的全新 profile）均为 `child … exit 0`；对应日志：[original](original-launch.log)、[fresh](fresh-profile-launch.log)、[book-prompt-only](book-prompt-only-launch.log)。原合成 profile 的 launcher 日志另回收到 `child 15094 exit -9`，发生在主进程退出后；未识别其身份（应用日志提到 Glycin），不把它当作主进程关闭失败，也不外推为所有辅助进程都正常退出。
 
 边界：
 
