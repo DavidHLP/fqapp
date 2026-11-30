@@ -1,0 +1,57 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "app_pid": 5290,
+  "backup": {
+    "success_bytes": 337,
+    "success_sha256": "b4c92c70b7d38e5b2b5fe81621537247fcc5b30e44a99f339541af928a2fba3b",
+    "overwrite_before_sha256": "2f800ce00a4b1aba1141c89b1b0a0a57ea6f7baf3fa88e6b131a5537bc51c167",
+    "cancel_sha256_before": "a30af57330179084bda0d9a6d06d75abc466fd3e6f65b93db2d55b1622044746",
+    "cancel_sha256_after": "a30af57330179084bda0d9a6d06d75abc466fd3e6f65b93db2d55b1622044746",
+    "top_level": {
+      "format": "fqapp.library-backup",
+      "version": 2,
+      "shelf": 0,
+      "history": 0,
+      "watched": 0,
+      "excludedLocalRecords": 2,
+      "ai_present": true
+    },
+    "hive_aggregate_sha256_before_invalid": "52f9f7137ca27800fe3454b8aae5587614defdfa4c5df07a6f1d67e69f3d9791",
+    "hive_aggregate_sha256_after_invalid": "52f9f7137ca27800fe3454b8aae5587614defdfa4c5df07a6f1d67e69f3d9791",
+    "hive_aggregate_sha256_after_truncated": "52f9f7137ca27800fe3454b8aae5587614defdfa4c5df07a6f1d67e69f3d9791"
+  },
+  "log_export": {
+    "entries": 315,
+    "bytes": 96196,
+    "lines": 1255,
+    "sha256": "3a75ef6558ed67bd6a13fecfd1a5e0462ed42c0c65b1b832f1f145df109acd1f",
+    "cancel_sha256_before": "6216e07cb1feff698dd27f76200584e7b15f14b4e1106a081656a4594fd403bb",
+    "cancel_sha256_after": "6216e07cb1feff698dd27f76200584e7b15f14b4e1106a081656a4594fd403bb",
+    "overwrite_before_sha256": "37d38eb351e2bbab9a1e5c62860adc5abb41b657553f8115c4226018eee4fafa"
+  },
+  "verified": [
+    "backup export success",
+    "backup overwrite cancel",
+    "backup overwrite confirm",
+    "backup restore valid empty backup",
+    "backup invalid JSON rejected without hive changes",
+    "backup truncated JSON rejected without hive changes",
+    "backup write failure",
+    "log export success",
+    "log export cancel",
+    "log export overwrite",
+    "log export write failure"
+  ],
+  "not_verified": [
+    "non-empty backup restore or merge conflict behavior",
+    "per-book TXT export",
+    "AI asset export",
+    "import permission failure",
+    "physical desktop or audio"
+  ]
+}
