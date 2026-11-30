@@ -1,0 +1,6 @@
+command: python3 /task/private/s303-close.py
+t0 = click 确认恢复到本机 (500,706)
+prev_bytes 3784
+first_write_ms 101.7
+close_click_ms 157.4
+window_gone_ms 284.3

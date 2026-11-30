@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63d4127ad15ce2c9178af31b03bb2438a3",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "environment": {
+    "container": "fqapp-308-s308lock",
+    "network": "none",
+    "display": "Xvfb :88 1000x850x24 + Openbox, GTK X11, software GL",
+    "keyring": "non-empty password, synthetic"
+  },
+  "baseline": {
+    "encrypted_boxes": 28,
+    "plaintext_boxes": 0,
+    "history_enc_bytes": 3784,
+    "local_book": "第2章, 全书 33.3%"
+  },
+  "restore_input": {
+    "format": "fqapp.library-backup v1",
+    "size_bytes": 1829411,
+    "shelf": 100,
+    "history": 9000,
+    "watched": 0
+  },
+  "close_timing": {
+    "first_history_write_ms": 101.7,
+    "titlebar_close_click_ms": 157.4,
+    "window_gone_ms": 284.3,
+    "exit": "child 1626 exit 0"
+  },
+  "after_restart": {
+    "opens": true,
+    "encrypted_boxes": 28,
+    "plaintext_boxes": 0,
+    "quarantine": 0,
+    "history_enc_bytes": 26632,
+    "shelf": "local book 2/3 plus 批量书99, 批量书98"
+  },
+  "retry": {
+    "reported": "新增 0 条收藏、8916 条进度、0 集已看标记；保留本机已有收藏/进度 184 条",
+    "applied_before_close": "100 shelf + 84 history"
+  },
+  "export_after_retry": {
+    "file_sha256": "6213ab80fbc570b9a799f25824539911e79b022f98bf90df0bf3865ea188c58c",
+    "shelf": 100,
+    "shelf_unique": 100,
+    "history": 9000,
+    "history_unique": 9000,
+    "watched": 0,
+    "excludedLocalRecords": 2
+  },
+  "local_book_readback": "第二章, 全书 33.3%",
+  "final_close": "child 2847 exit 0",
+  "input_limits_observed": {
+    "over_16mb": "备份文件超过 16 MB",
+    "over_10000_rows": "备份列表无效或超过 10000 条"
+  },
+  "conclusion": {
+    "s3_03_recovery_close": "partial verified",
+    "s3_03_overall": "partial",
+    "issue_308": "OPEN"
+  }
+}
