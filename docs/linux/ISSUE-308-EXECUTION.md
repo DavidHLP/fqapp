@@ -9,9 +9,10 @@
 | A0-META | **verified** | 精确 SHA 的 Arch CI 成功，产物 62,452,309 字节，实际可下载，到期 2027-02-20T00:21:06Z。[候选记录](issue-308-evidence/v4-20261121/A0/CANDIDATE.md) |
 | A0-CONTENT | **verified** | ZIP 与四项内部摘要一致，实包版本、源码归档、marker 和 manifest 匹配冻结提交和树。[内容核验](issue-308-evidence/v4-20261121/A0/content-verification.log) |
 | A1-INSTALL | **verified** | 干净镜像依赖交易解析通过，预装镜像普通安装通过，Qkk 229/0，launcher 和 desktop 静态核对通过。安装后 `cmp` 探针缺失已用同一安装快照只读复核补齐。[安装记录](issue-308-evidence/v4-20261121/A1-INSTALL/INSTALL.md) |
-| A1-READ | **unable-to-verify** | Wayland 自动化后端关闭，产品未启动，GTK 导入、阅读和关窗未执行。[桌面阅读记录](issue-308-evidence/v4-20261121/A1-READ/READ.md) |
+| A1-READ | **failed** | 私有 X11 的 GTK 导入、三章目录、第二章正文和全书 33.3% 已核验。同 profile 崩溃重启后读回一致。三次标题栏关闭中，两次产生同栈 SIGABRT。[2026-11-30 复验记录和截图](issue-308-evidence/v4-20261121/A1-READ/RETEST-4.md) |
+| A2-PREP | **部分 verified** | 只读核对当前 USB S/PDIF 输出与镜像中文语音文件。物理输出和人耳听感仍待验证。 |
 
-下一步是在支持 Wayland 输入的隔离会话，复用 v4 已安装镜像和新私有 profile 完成 A1-READ。A2-PREP 与 F1 本批未执行。
+下一步是含关窗修复候选的同场景复验。F1、A2、A3、A4 等待各自前提。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
