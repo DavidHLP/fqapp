@@ -1,0 +1,35 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "environment": {
+    "display": ":90 Xvfb/Openbox, software OpenGL",
+    "profile": "copy of the S2-06 merge profile: 26 *_enc.hive, shelf A 33% and B 50%",
+    "keyring": "fresh empty keyring on a new private bus"
+  },
+  "wrong_key": {
+    "pid": 25313,
+    "ui": "无法读取本地数据；请检查设备可用空间后重试。",
+    "encrypted_boxes": 26,
+    "unchanged_boxes": 26,
+    "plaintext_hive": 0,
+    "unreadable_quarantine": 0,
+    "fresh_keyring_logged_writes": true
+  },
+  "recovery": {
+    "restored_user_keystore_sha256": "b09a1ee4f96a3dc3c95da1121ac15b9d99dae6deefd8ed6ab4b963fea5f1441b",
+    "same_process_retry": "still failed",
+    "restart_pid": 25614,
+    "shelf_progress": {"700001": 0.33, "700002": 0.5},
+    "close_exit": 0
+  },
+  "boundaries": [
+    "empty-password keyring only; no locked keyring, wrong password or real user keyring",
+    "same-process retry after replacing the keyring cannot recover; a new process is required",
+    "synthetic shelf from S2-06, not real user data",
+    "no physical desktop, GPU or audio"
+  ]
+}

@@ -1,0 +1,8 @@
+
+(com.fqapp.fqapp:25614): atspi-WARNING **: 20:52:02.859: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+
+(com.fqapp.fqapp:25614): Atk-CRITICAL **: 20:52:02.906: atk_socket_embed: assertion 'plug_id != NULL' failed
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+
+** (com.fqapp.fqapp:25614): WARNING **: 20:52:03.148: Timed out waiting for OpenGL frame of size 998x720 (have 1280x720)
