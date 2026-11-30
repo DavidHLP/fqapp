@@ -1,0 +1,3 @@
+** Message: 20:23:12.668: The gnome-keyring control directory has invalid permissions. It must be only be accessible by its owner (ie: 0700): /task/private/s3-08/runtime/keyring
+** Message: 20:23:12.668: The gnome-keyring control directory has invalid permissions. It must be only be accessible by its owner (ie: 0700): /task/private/s3-08/runtime/keyring
+GNOME_KEYRING_CONTROL=/task/private/s3-08/runtime/keyring-0JYDZ3

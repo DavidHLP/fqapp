@@ -1,0 +1,6 @@
+# non-encrypted hive files (must be empty)
+# encrypted hive count
+26
+# non-empty encrypted hive files
+ai_settings_v1_enc.hive 1019
+drama_download_v1_enc.hive 117

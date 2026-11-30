@@ -1,0 +1,30 @@
+{
+  "candidate": {
+    "package": "fqapp 1.0.207-1",
+    "source": "360aaa63",
+    "package_sha256": "062e9f1090aa41f3356e10f7a7562cc5756e21dd74f380f40fcddb65115d89a2",
+    "aot_sha256": "0bbcf6f4873a33a46d7c1c36d5a3f47903789b17f0a7ef3c43955aeab1aef6d9"
+  },
+  "missing_service": {
+    "pid": 18386,
+    "ui": "无法读取本地数据；请检查设备可用空间后重试。",
+    "home_files": 0,
+    "log_error": "libsecret_error: Failed to unlock the keyring"
+  },
+  "recovered_same_process": {
+    "pid": 18386,
+    "bus_names": ["org.freedesktop.secrets", "org.gnome.keyring"],
+    "initial_encrypted_boxes": 12,
+    "restarted_pid": 18691,
+    "encrypted_boxes_after_restart": 26,
+    "plaintext_hive_files": 0,
+    "keyring_files": {
+      "login.keyring": {"size": 1366, "mode": "0600"},
+      "user.keystore": {
+        "size": 207,
+        "mode": "0600",
+        "sha256": "b09a1ee4f96a3dc3c95da1121ac15b9d99dae6deefd8ed6ab4b963fea5f1441b"
+      }
+    }
+  }
+}

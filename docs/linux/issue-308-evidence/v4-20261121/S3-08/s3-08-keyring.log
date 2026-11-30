@@ -1,0 +1,25 @@
+** Message: 20:20:16.157: The gnome-keyring control directory has invalid permissions. It must be only be accessible by its owner (ie: 0700): /task/private/s3-08/runtime/keyring
+** Message: 20:20:16.157: The gnome-keyring control directory has invalid permissions. It must be only be accessible by its owner (ie: 0700): /task/private/s3-08/runtime/keyring
+GNOME_KEYRING_CONTROL=/task/private/s3-08/runtime/keyring-SIYOZ3
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.633: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.769: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.776: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.795: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.940: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.945: asked to register item /org/freedesktop/secrets/collection/login/2, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.949: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:20:59.952: asked to register item /org/freedesktop/secrets/collection/login/3, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:21:37.077: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:21:37.079: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+
+** (gnome-keyring-daemon:18500): WARNING **: 20:21:37.082: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered

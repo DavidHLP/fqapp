@@ -1,0 +1,7 @@
+method return time=1796070192.663080 sender=org.freedesktop.DBus -> destination=:1.9 serial=3 reply_serial=2
+   array [
+      string "org.freedesktop.DBus"
+      string ":1.7"
+      string ":1.9"
+      string ":1.6"
+   ]

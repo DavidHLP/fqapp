@@ -1,0 +1,4 @@
+# keyring files
+/task/private/s3-08/data/keyrings/user.keystore 207 600
+/task/private/s3-08/data/keyrings/login.keyring 1366 600
+b09a1ee4f96a3dc3c95da1121ac15b9d99dae6deefd8ed6ab4b963fea5f1441b  /task/private/s3-08/data/keyrings/user.keystore
