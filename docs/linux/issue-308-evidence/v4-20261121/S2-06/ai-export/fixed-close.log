@@ -1,0 +1,4 @@
+gtk-launch 0
+[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF).
+package:media_kit_libs_linux registered.
+child 19198 exit 0

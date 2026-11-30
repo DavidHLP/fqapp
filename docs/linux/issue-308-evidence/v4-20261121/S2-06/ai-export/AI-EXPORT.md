@@ -1,6 +1,6 @@
 # 按书导出 AI 资产：空态、成功路径与仅提示词缺口
 
-2026-11-30 22:39–22:48 PST。**S2-06 的按书 AI 资产导出为部分 verified。** 空态提示、两本合成书的按书导出、导出文件只含所选书的反馈与本书提示词，以及导出文件在全新 profile 中恢复并只列回该书，均已实测。**只含“本书提示词”的书不会出现在按书导出列表中**，因此该书的提示词无法通过这个入口导出；这是本候选已复现的功能缺口，不记为通过。
+2026-11-30 22:39–22:48 PST，修复后复验 23:20–23:35 PST。**S2-06 的按书 AI 资产导出为 verified（限隔离 X11 与合成数据）。** 空态提示、两本合成书的按书导出、导出文件只含所选书的反馈与本书提示词，以及导出文件在全新 profile 中恢复并只列回该书，均已实测。最初候选 `1.0.207-1`（源码 `360aaa63`）上复现了**只含“本书提示词”的书不会出现在按书导出列表中**的缺口；该缺口由 #533 修复，并在包含 #530 的完整包上复验通过，见第 6 节。原始失败证据保留在第 4 节。
 
 ## 环境与包
 
@@ -50,3 +50,18 @@ A 文件中的反馈注释为 `S2-06 AI export sentinel A`，B 文件为 `S2-06 
 - `capture()` 的 `usage` 没有按 `bookId` 过滤；本次 `usage` 为 0，因此多书用量聚合是否应按书隔离仍未证明，也没有据此判定失败。
 - 未覆盖按书 TXT 导出、冲突/tombstone、超过 16 MB 的分段、覆盖确认、并发写入或磁盘失败。
 - S2-06 整体仍为部分验证；`#308` 保持 OPEN。
+
+## 6. 修复后复验
+
+修复分支 `fix/issue-308-ai-book-export` 增加对 `AiSettingsStore.allBookOverrides` 的扫描，只把 `behaviorPrompt` 为字符串的书加入按书导出列表；回归测试同时断言只有 `displayMode` 覆盖的书仍不出现。PR [#533](https://github.com/ch6vip/novel-sound/pull/533) 的 `dart-gate`、`format` 和 Arch 检查通过。
+
+产品复验使用包含 #530 与 #533 的临时构建：源码 `ddbe1931`（`bd5273df` + `19bfb26`），[Arch run 46533638016](https://github.com/DavidHLP/fqapp/actions/runs/46533638016)。包 `fqapp 1.0.207-1` SHA256 `824211bb0cbe0e0dac32e1a118b4a0fae06d8e9042456167404ecac154b431fb`，AOT `libapp.so` SHA256 `5820dc8224fde20130a88e49bc1204fabb681e5b0fa19c593c0860a04d2e0730`，源码树 `3595c105a0a9a544c6e14e4f456de1082a46cfa9`。干净容器 `fqapp-308-pkgcheck` 中 `pacman -U` exit 0，`pacman -Qkk` 为 229 个文件、1 个差异，差异是容器 `NoExtract = usr/share/doc/*` 排除的目录；与旧包比较文件清单均为 229 项且无差异。受验 UI 容器仍沿用原 `CapDrop=ALL` 环境，`pacman` 无法取得 root 事务能力，因此按包内同一 `usr` 树展开到 `/usr`；展开前后文件清单 229/229 一致，`libapp.so` 哈希与包内一致。这不改变产品行为，但安装事务本身由干净容器单独核对。
+
+同一 profile 中先以旧包恢复 C-only 备份并复现缺失，再替换为修复包启动：
+
+- C-only 恢复后仍为 0 收藏、0 进度、0 集已看、0 章反馈；按书导出列表现在显示 `s206-ai-book-c`。[修复后列表](screenshots/10-fixed-chooser-c.png)
+- 选择 C 保存后显示「已按书导出：s206-ai-book-c。」。[导出完成](screenshots/11-fixed-export-c.png)
+- 导出文件 [c-export.json](c-export.json) SHA256 `8077e093e4d41d3b82bdf1c4a0ddf85fc8c44d4180f29fe25b1d39ef03b78df8`；AI 分段只有 `promptState.books["s206-ai-book-c"] = "C-only book prompt"`，反馈、提示词历史、候选、试验、试验判定、用量、待绑定和费率均为 0，书架和进度为空。
+- 在另一个全新 profile 导入该导出文件：预览 0/0/0，恢复显示 0 条收藏、0 条进度、0 集已看、0 章反馈、0 条提示词历史；再次打开按书导出只显示 C。[恢复结果](screenshots/12-fixed-roundtrip-restored.png) · [往返后仍列 C](screenshots/13-fixed-roundtrip-chooser-c.png)
+
+关闭复验：同一修复包上两次标题栏关闭分别为 106 ms 和 107 ms，launcher 均记录 `child … exit 0`；对应日志 [fixed-close.log](fixed-close.log)、[fixed-roundtrip-close.log](fixed-roundtrip-close.log)。第二次关闭日志含 GTK 事件和 OpenGL 帧尺寸警告，但没有 abort 或 core；容器 `coredumpctl` 目录无新文件。此复验仍限于隔离 Xvfb/Openbox 与软件渲染，未覆盖物理 Wayland/GPU、真实用户数据或音频。

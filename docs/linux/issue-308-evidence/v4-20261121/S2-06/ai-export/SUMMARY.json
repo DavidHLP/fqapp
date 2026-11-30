@@ -2,7 +2,7 @@
   "issue": 308,
   "task": "S2-06-ai-per-book-export",
   "date": "2026-11-30",
-  "verdict": "partial verified",
+  "verdict": "verified for per-book AI export in isolated X11; original candidate gap retained",
   "scope": "isolated X11, synthetic library and AI assets; no network or audio",
   "candidate": {
     "package": "fqapp 1.0.207-1",
@@ -135,6 +135,62 @@
     "screenshots": [
       "screenshots/08-book-prompt-only-restored.png",
       "screenshots/09-book-prompt-only-missing.png"
+    ]
+  },
+  "fix_retest": {
+    "verdict": "verified",
+    "fix_pr": "https://github.com/ch6vip/novel-sound/pull/533",
+    "fix_commit": "19bfb2637b60f0044e57d76abca886a16d95137c",
+    "combined_source_commit": "ddbe1931d9ae36af2e897e1f5b5c04b1f25fd46e",
+    "combined_source_tree": "3595c105a0a9a544c6e14e4f456de1082a46cfa9",
+    "combined_with": "https://github.com/ch6vip/novel-sound/pull/530",
+    "build_run": "https://github.com/DavidHLP/fqapp/actions/runs/46533638016",
+    "package": "fqapp 1.0.207-1",
+    "package_sha256": "824211bb0cbe0e0dac32e1a118b4a0fae06d8e9042456167404ecac154b431fb",
+    "aot_sha256": "5820dc8224fde20130a88e49bc1204fabb681e5b0fa19c593c0860a04d2e0730",
+    "install_check": {
+      "container": "fqapp-308-pkgcheck",
+      "pacman_u_exit": 0,
+      "pacman_qkk": "229 total files, 1 altered directory excluded by NoExtract=usr/share/doc/*",
+      "file_list": "229 old vs 229 new, no differences"
+    },
+    "ui_install": "The UI container has CapDrop=ALL and cannot run a pacman transaction; the package's usr tree was extracted with tar. File lists are 229/229 and libapp.so hash matches the package.",
+    "observed": {
+      "restored_c_only": "0 shelf, 0 history, 0 watched, 0 feedback",
+      "chooser_ids": [
+        "s206-ai-book-c"
+      ],
+      "export_file": "c-export.json",
+      "export_sha256": "8077e093e4d41d3b82bdf1c4a0ddf85fc8c44d4180f29fe25b1d39ef03b78df8",
+      "export_book_prompts": {
+        "s206-ai-book-c": "C-only book prompt"
+      },
+      "export_other_ai_sections": "0 for feedback, prompts, candidates, trials, trialResults, usage, pending and rates",
+      "export_shelf_history_watched": "0 / 0 / 0",
+      "roundtrip_profile_chooser_ids": [
+        "s206-ai-book-c"
+      ]
+    },
+    "closes": [
+      {
+        "scenario": "per-book export profile",
+        "elapsed_ms": 106,
+        "exit": 0,
+        "log": "fixed-close.log"
+      },
+      {
+        "scenario": "fresh profile after importing the exported C-only file",
+        "elapsed_ms": 107,
+        "exit": 0,
+        "log": "fixed-roundtrip-close.log",
+        "note": "GTK event and OpenGL frame-size warnings; no abort or core"
+      }
+    ],
+    "screenshots": [
+      "screenshots/10-fixed-chooser-c.png",
+      "screenshots/11-fixed-export-c.png",
+      "screenshots/12-fixed-roundtrip-restored.png",
+      "screenshots/13-fixed-roundtrip-chooser-c.png"
     ]
   },
   "closes": [
