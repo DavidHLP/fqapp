@@ -1,0 +1,8 @@
+{"stage":"install-old","command":"pacman -U --noconfirm /payload/fqapp-1.0.205-1-x86_64.pkg.tar.zst","exit":0,"check":"pacman -Q fqapp -> 1.0.205-1; pacman -Qkk fqapp -> 229 total files, 0 altered files"}
+{"stage":"create-data","command":"gtk-launch com.fqapp.fqapp; GTK import chinese-tts-three-chapters.txt; TOC -> chapter 2","exit":0,"check":"shelf book card; chapter 2 全书 33.3%; titlebar close child 220 exit 0"}
+{"stage":"snapshot","command":"cd /task/private/home && sha256sum *_enc.hive","exit":0,"check":"28 encrypted boxes, 0 plaintext .hive"}
+{"stage":"upgrade","command":"pacman -U --noconfirm /payload/fqapp-1.0.207-1-x86_64.pkg.tar.zst","exit":0,"check":"Old Version 1.0.205-1 -> New Version 1.0.207-1; pacman -Q -> 1.0.207-1; Qkk 229/0; marker 360aaa63; AOT 0bbcf6f4"}
+{"stage":"hash-check","command":"sha256sum -c /logs/s306-pre-upgrade.sha256","exit":0,"check":"28/28 OK, no encrypted box changed"}
+{"stage":"readback-after-upgrade","command":"gtk-launch com.fqapp.fqapp; shelf -> book card","exit":0,"check":"shelf 2/3; chapter 2 全书 33.3%; close child 2502 exit 0"}
+{"stage":"binary-downgrade-observation","command":"pacman -U --noconfirm /payload/fqapp-1.0.205-1-x86_64.pkg.tar.zst","exit":0,"check":"warning: downgrading package fqapp (1.0.207-1 => 1.0.205-1); Qkk 229/0; marker 8e4571ad"}
+{"stage":"readback-after-downgrade","command":"gtk-launch com.fqapp.fqapp; shelf -> book card","exit":0,"check":"shelf 2/3; chapter 2 全书 33.3%; close child 2904 exit 0"}
