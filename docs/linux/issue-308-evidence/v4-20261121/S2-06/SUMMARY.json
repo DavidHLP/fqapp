@@ -41,6 +41,7 @@
     "backup restore valid empty backup",
     "backup invalid JSON rejected without hive changes",
     "backup truncated JSON rejected without hive changes",
+    "backup import permission failure",
     "backup write failure",
     "log export success",
     "log export cancel",
@@ -51,7 +52,6 @@
     "non-empty backup restore or merge conflict behavior",
     "per-book TXT export",
     "AI asset export",
-    "import permission failure",
     "physical desktop or audio"
   ]
 }
