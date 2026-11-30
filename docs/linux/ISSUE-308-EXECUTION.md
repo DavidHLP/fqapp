@@ -12,8 +12,9 @@
 | A1-READ | **verified** | 候选 B（`bd5273df` 完整包）在隔离 X11 上完成 GTK 导入、三章目录、第二章正文与全书 33.3%，同 profile 读回一致；22 次标题栏关闭全部 exit 0。候选 A 的残留 SIGSEGV 见记录。[2026-11-30 复验记录和截图](issue-308-evidence/v4-20261121/A1-READ/RETEST-5.md) |
 | A2-PREP | **部分 verified** | 只读核对当前 USB S/PDIF 输出与镜像中文语音文件。物理输出和人耳听感仍待验证。 |
 | F1 | **verified（协议级）** | 服务不可达时中文错误可见且进程存活；同一 PID 在原 socket 重连，连续 18 次 `SPEAK`/`BEGIN`/`END`，无新增 `TTS_ERROR`。ALSA `null` 静默合成，不代表可听语音。[SERVICE-RECOVERY](issue-308-evidence/v4-20261121/F1/SERVICE-RECOVERY.md) |
+| A4 | **verified（静默合成）** | 两次在 MPRIS `Playing` 且 SSIP 已 `BEGIN` 时标题栏关窗：103.2/103.7 ms 退出，`exit 0`，无 core，MPRIS/SSIP 释放；同 profile 读回第三章 66.7%。A2 人耳仍 unable。[ACTIVE-TTS-CLOSE](issue-308-evidence/v4-20261121/A4/ACTIVE-TTS-CLOSE.md) |
 
-[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，无评审，未合并。A1-READ 与 F1 已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify，A3 活跃 MPRIS 与 A4 朗读中关窗未执行。
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，无评审，未合并。A1-READ、F1 与 A4 已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
