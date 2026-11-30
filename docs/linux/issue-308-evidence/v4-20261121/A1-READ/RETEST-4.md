@@ -39,3 +39,15 @@ Xvfb 21.1.25-2，Openbox 3.6.1-14，xdotool 4.20260303.1-1。容器内 `DISPLAY=
 ## 下一验收门
 
 A2-PREP 已静默核对宿主 PipeWire Pulse 可达，默认 USB S/PDIF 输出挂起、未静音、左右各 3%。镜像中 `sd_espeak-ng`、普通话 `cmn` 语音和词典存在。尚无服务接通、物理声路或人耳证据。v4 的关窗门仍失败。后续须在含修复的明确候选上复验，再推进 F1 的缺服务报错和同址恢复、A2 的实际中文听感、A3 与 A4 的活跃会话。#308 保持打开。
+
+## 修复对照（2026-11-30 07:22–07:35 PST）
+
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 使用 Flutter 的应用退出入口。对照镜像为上文 `1.0.207-1` 的安装快照。修复组仅在 `/usr/lib/fqapp/lib/libapp.so` 只读挂载相同基线加修复后编译的应用 AOT。runner、Flutter engine、系统依赖、Openbox 和桌面启动入口相同。各组使用各自的私有 keyring 和 profile 副本。测试未接宿主音频。
+
+| 对象 | 关窗与重启实测 |
+| --- | --- |
+| 原始 master 实包，`b615c05d` | 两次打开第二章后正常点击标题栏，宿主 PID 2209042、2228911 的 `waitpid` 均为 −6，两个 core 均含 `g_mutex_clear ← libflutter_linux_gtk.so+0x541385`。 |
+| 修复提交，`7a642a6d6a978c8f48d77446c76e536428e8cdd8` | `libapp.so` SHA256 `3f8fcba31096ded1a4f3818e773c63920c3d9f3a540c438e6860d14c81367d50`。三次主进程 PID 分别为 2284130、2284787、2285401。点击 × 至确认窗口和进程均消失的上界分别为 103.5、103.2、103.4 ms。每次 `gtk-launch` 和主进程的 `waitpid` 均为 0。三次按 PID 和启动时间查询 core 均 exit 1，返回 `No coredumps found.`。每次均由首页进入书架，书卡为 2/3，直接打开显示第二章正文及全书 33.3%。后两次是同 profile 正常关闭后的新进程。[最终提交重启读回](x11-fix-readback.png) |
+| 格式整理前的同一修复，用空白 profile 从头导入 | 应用 AOT SHA256 `94e7945d37c5397fe4e5b09a417880fbbc781ce907c30b2d9479517e1f045553`。默认入口 → 空书架 → GTK 文件选择器 → 三章目录 → 第二章。宿主 PID 2248442 正常关窗，`waitpid=0`。新 PID 2257786 在同一 profile 直接读回第二章和 33.3%，再关窗也是 0。两次 core 查询均无记录。[从空书架导入后的三章目录](x11-fix-import-toc.png) |
+
+这些运行验证了修复提交的应用层产物在该虚拟 X11 会话中的关窗行为。发行或下一轮 A1 应绑定带修复的完整 Arch 包，同候选的语音和活跃媒体门另行取证。
