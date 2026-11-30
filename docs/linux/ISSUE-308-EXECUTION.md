@@ -15,7 +15,7 @@
 | A4 | **verified（静默合成）** | 两次在 MPRIS `Playing` 且 SSIP 已 `BEGIN` 时标题栏关窗：103.2/103.7 ms 退出，`exit 0`，无 core，MPRIS/SSIP 释放；同 profile 读回第三章 66.7%。A2 人耳仍 unable。[ACTIVE-TTS-CLOSE](issue-308-evidence/v4-20261121/A4/ACTIVE-TTS-CLOSE.md) |
 | S2-08 MPRIS 协议 | **verified（静默合成）** | 私有 bus 定位 owner/PID；读取能力、状态、元数据、Volume/Rate；Pause/Play/Stop 与 SSIP `CANCEL`/`SPEAK`/断开对应，Volume 0.25→`-50`、Rate 1.5→`29`。全局媒体键未验。[MPRIS-PROTOCOL](issue-308-evidence/v4-20261121/S2-08/MPRIS-PROTOCOL.md) |
 | S2-06 GTK 备份/日志导出 | **部分 verified** | 真实 GTK 备份导出/恢复、覆盖取消/确认、无效/截断 JSON、读取权限失败、只读目录写入失败；日志 TXT 315 条导出、取消、覆盖、写入失败。成功恢复为空备份；另以合成可移植记录验证非空合并（A 33% 保留、B 50% 新增、重复导入 0 新增、同 profile 重启读回）；真实冲突/tombstone、本地书籍合并与按书 TXT/AI 资产导出未覆盖。[S2-06](issue-308-evidence/v4-20261121/S2-06/S2-06.md) · [合并增量](issue-308-evidence/v4-20261121/S2-06/merge/MERGE.md) |
-| S2-06 按书 AI 资产导出 | **部分 verified** | 空态 verified；A/B 两书各 1 条反馈与本书提示词恢复后，选择框列出两书，导出文件只含各自反馈/本书提示词，保留书架 102/进度 51，无串入；全新 profile 导入 A 后恢复 102 收藏、51 进度、1 章反馈，按书列表只列 A。**failed**：只含本书提示词的书 C 恢复后不出现于按书列表，根因是 `bookIdsWithAssets()` 未扫描 `allBookOverrides`，而 `capture()` 会导出 `bookPrompts`。三次关闭 exit 0；未覆盖 usage 非零、真实资料、>16 MB、并发。[AI-EXPORT](issue-308-evidence/v4-20261121/S2-06/ai-export/AI-EXPORT.md) |
+| S2-06 按书 AI 资产导出 | **verified（限隔离 X11/合成数据）** | 空态 verified；A/B 两书各 1 条反馈与本书提示词恢复后，选择框列出两书，导出文件只含各自反馈/本书提示词，保留书架 102/进度 51，无串入；全新 profile 导入 A 后恢复 102 收藏、51 进度、1 章反馈，按书列表只列 A。原候选 `1.0.207-1` 上 C-only failed（`bookIdsWithAssets()` 未扫描 `allBookOverrides`）；PR #533 修复后在包含 #530 的完整包 `ddbe1931` 上复验：列表显示 C、导出 AI 段只有 C 的本书提示词、全新 profile 往返仍列 C，两次关闭 106/107 ms 均 exit 0。未覆盖真实资料、>16 MB、并发。[AI-EXPORT](issue-308-evidence/v4-20261121/S2-06/ai-export/AI-EXPORT.md) |
 | S2-02 第二实例 | **verified（限同 HOME 拒绝）** | 同 HOME/bus/display 再启动 `rc=23`（56 ms），stderr 为 writer lock；未创建窗口，第一实例存活，26/26 加密箱 SHA256 不变，书架 A 33%/B 50%；第一实例关闭 `exit 0`。[S2-02](issue-308-evidence/v4-20261121/S2-02/second-instance/SECOND-INSTANCE.md) |
 | S3-08 Secret Service 缺失/恢复 | **部分 verified** | 无 `org.freedesktop.secrets` 时应用拒绝进入首页、未创建 Hive，日志 `libsecret_error: Failed to unlock the keyring`；同 bus 启动空密码 keyring 后同一 PID 重试成功，生成 12 个 `*_enc.hive`；同 profile 重启进入首页、空书架，最终 26 个 `*_enc.hive`、0 个未加密 `.hive`。错误密钥场景：fresh keyring 启动拒绝进入首页，26/26 加密箱 SHA256 不变、0 明文、0 quarantine；换回原 keyring 后同一 PID 重试仍失败，重启读回 A 33%/B 50%。未覆盖真实用户 keyring、并发与物理桌面。[S3-08](issue-308-evidence/v4-20261121/S3-08/S3-08.md) · [错误密钥](issue-308-evidence/v4-20261121/S3-08/wrong-key/WRONG-KEY.md) |
 | S3-08 锁定 keyring/错误密码 | **部分 verified** | 非空密码 keyring 正常建数据（28 加密箱、第二章 33.3%）；以错误密码启动后 collection `Locked=true`，应用拒绝进入首页、显示本地数据错误，28/28 加密箱 SHA256 不变、0 明文、0 quarantine；换回正确密码后新进程读回 2/3 与 33.3%。同 PID 重试结果不明确，未判定；无可用 prompter，不覆盖用户在提示框输错/取消。[LOCKED-KEYRING](issue-308-evidence/v4-20261121/S3-08/locked-keyring/LOCKED-KEYRING.md) |
@@ -26,7 +26,7 @@
 | S3-06/S3-07 降级 | **unable-to-verify** | 反向 `pacman -U` 显示 `downgrading fqapp (1.0.207-1 => 1.0.205-1)`，旧二进制能读回 33.3%；但无降级合同，只记二进制回退观察，不通过 S3-07。 |
 | S3-03 恢复中关窗 | **部分 verified** | 100 收藏/9000 进度合成备份，第一次写历史后约 56 ms 点击标题栏 ×，窗口 284 ms 内消失、`exit 0`；重启后 28 加密箱、0 明文、0 quarantine；关窗前写入 184 条，重试补齐 8916 条进度，导出 100/9000 均唯一，本地书仍为 33.3%。关窗保留部分记录、需重试补齐，不是事务性提交；下载/媒体中关窗未验。[RECOVERY-CLOSE](issue-308-evidence/v4-20261121/S3-03/recovery-close/RECOVERY-CLOSE.md) |
 
-[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，未合并。A1-READ、F1、A4、S2-08 私有 MPRIS 协议、S2-06 部分路径与按书 AI 导出部分路径、S3-01 信号启动安全、S3-06 候选间升级、S3-08 缺失 Secret Service、错误密钥、锁定 keyring、删除/损坏 keyring 与恢复中断，以及 S2-02 第二实例拒绝已在完整候选包上完成；按书 AI 导出仍缺“仅有本书提示词”的书，A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验；S3-07 无降级合同。
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，未合并；[PR #533](https://github.com/ch6vip/novel-sound/pull/533) 修复按书 AI 导出的 C-only 缺口，head `19bfb26`，8 项 CI 通过，未合并。A1-READ、F1、A4、S2-08 私有 MPRIS 协议、S2-06 部分路径与按书 AI 导出、S3-01 信号启动安全、S3-06 候选间升级、S3-08 缺失 Secret Service、错误密钥、锁定 keyring、删除/损坏 keyring 与恢复中断，以及 S2-02 第二实例拒绝已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify；A3 依赖可听媒体会话，未执行；全局媒体键未验；S3-07 无降级合同。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
@@ -498,3 +498,11 @@ PR419诊断包关窗续测：用户点击关闭后main PID30实际消失，本�
 按用户要求处理冲突：774c7c53将实际上游master15d31281合入分支，预演与实际合并均无文本冲突，保留新启动闸门/预热/传输层更新。相对新基线净差异仍为原5个修复/回归文件；原生及32项ASan、3项打包、19项桌面平台测试通过。已推送，新headCI待完成；不提升既有包的运行验收范围。记录：`/home/david/.cache/fqapp-pr419-base-sync-20261117/RESULT.json`。
 
 PR419基线同步最终核对：774c7c53相对上游15d31281全部检查SUCCESS（history guard有两次成功run），状态CLEAN/MERGEABLE，代码冲突已消除。当前账号仅READ，待维护者合并；不重复尝试此前被拒绝的合并权限。
+
+### v4 S2-06 按书 AI 导出 C-only 修复复验（2026-11-30 PST）
+
+原候选 `fqapp 1.0.207-1`（源码 `360aaa63`）在隔离 X11 上复现：只含本书提示词的书 C 恢复后不进入按书导出列表。根因是 `AiBackupService.bookIdsWithAssets()` 未扫描 `AiSettingsStore.allBookOverrides`，而 `capture()` 会导出 `bookPrompts`。修复 PR [#533](https://github.com/ch6vip/novel-sound/pull/533) 只把 `behaviorPrompt` 为字符串的书加入列表，新增回归覆盖“仅提示词书出现、仅 displayMode 书不出现、导出只含该书提示词”。head `19bfb26` 的 8 项 CI 全部通过。
+
+完整包复验使用 `ddbe1931`（`bd5273df` + `19bfb26`，含 #530），[Arch run 46533638016](https://github.com/DavidHLP/fqapp/actions/runs/46533638016)。包 `fqapp 1.0.207-1` SHA256 `824211bb…`，AOT `5820dc82…`。干净容器 `fqapp-308-pkgcheck` 中 `pacman -U` exit 0；受验 UI 容器沿用 `CapDrop=ALL`，按包内同一 `usr` 树展开，文件清单 229/229 无差异，AOT 哈希一致。产品结果：C-only 恢复后列表出现 `s206-ai-book-c`；导出文件 AI 段只有 `promptState.books["s206-ai-book-c"] = "C-only book prompt"`，其余 AI 段为空；全新 profile 导入该文件后按书列表仍只列 C；两次标题栏关闭 106/107 ms，launcher 均记录 `child … exit 0`，无 core。第二次日志有 GTK/OpenGL 警告但无 abort。
+
+证据：[AI-EXPORT.md](issue-308-evidence/v4-20261121/S2-06/ai-export/AI-EXPORT.md)，公开提交 `90ce118c`，[Issue 评论](https://github.com/ch6vip/novel-sound/issues/308#issuecomment-7295369455)。边界仍为隔离 X11/Openbox、软件渲染、合成数据、无网络/音频；#530 与 #533 均未合并，#308 保持 OPEN。
