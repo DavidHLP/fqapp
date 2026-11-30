@@ -9,10 +9,11 @@
 | A0-META | **verified** | 精确 SHA 的 Arch CI 成功，产物 62,452,309 字节，实际可下载，到期 2027-02-20T00:21:06Z。[候选记录](issue-308-evidence/v4-20261121/A0/CANDIDATE.md) |
 | A0-CONTENT | **verified** | ZIP 与四项内部摘要一致，实包版本、源码归档、marker 和 manifest 匹配冻结提交和树。[内容核验](issue-308-evidence/v4-20261121/A0/content-verification.log) |
 | A1-INSTALL | **verified** | 干净镜像依赖交易解析通过，预装镜像普通安装通过，Qkk 229/0，launcher 和 desktop 静态核对通过。安装后 `cmp` 探针缺失已用同一安装快照只读复核补齐。[安装记录](issue-308-evidence/v4-20261121/A1-INSTALL/INSTALL.md) |
-| A1-READ | **failed** | 私有 X11 的 GTK 导入、三章目录、第二章正文和全书 33.3% 已核验。同 profile 崩溃重启后读回一致。三次标题栏关闭中，两次产生同栈 SIGABRT。[2026-11-30 复验记录和截图](issue-308-evidence/v4-20261121/A1-READ/RETEST-4.md) |
+| A1-READ | **verified** | 候选 B（`bd5273df` 完整包）在隔离 X11 上完成 GTK 导入、三章目录、第二章正文与全书 33.3%，同 profile 读回一致；22 次标题栏关闭全部 exit 0。候选 A 的残留 SIGSEGV 见记录。[2026-11-30 复验记录和截图](issue-308-evidence/v4-20261121/A1-READ/RETEST-5.md) |
 | A2-PREP | **部分 verified** | 只读核对当前 USB S/PDIF 输出与镜像中文语音文件。物理输出和人耳听感仍待验证。 |
+| F1 | **verified（协议级）** | 服务不可达时中文错误可见且进程存活；同一 PID 在原 socket 重连，连续 18 次 `SPEAK`/`BEGIN`/`END`，无新增 `TTS_ERROR`。ALSA `null` 静默合成，不代表可听语音。[SERVICE-RECOVERY](issue-308-evidence/v4-20261121/F1/SERVICE-RECOVERY.md) |
 
-[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 的应用 AOT 在同一安装镜像上三次正常退出，均无 core。下一步是含修复的完整候选包复验。F1、A2、A3、A4 等待各自前提。
+[PR #530](https://github.com/ch6vip/novel-sound/pull/530) 已 ready，head `bd5273df`，CI 通过，无评审，未合并。A1-READ 与 F1 已在完整候选包上完成；A2 的物理中文听感仍 unable-to-verify，A3 活跃 MPRIS 与 A4 朗读中关窗未执行。
 
 ## 当前状态：PR419新窗口关闭复验通过；临时日志已移除，待最终CI及后续验收
 
