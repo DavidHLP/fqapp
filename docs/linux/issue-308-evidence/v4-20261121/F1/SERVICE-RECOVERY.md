@@ -4,7 +4,7 @@
 
 ## 受验对象
 
-Arch x86_64 容器，Xvfb 1000 × 850（`:88`）+ Openbox，GTK X11，Mesa 软件 OpenGL；不联网，不挂宿主显示或音频，使用私有 HOME/XDG、D-Bus 与 keyring。候选为 v4 候选 B：`fqapp 1.0.207-1`，包 SHA256 `062e9f10…`，应用 AOT SHA256 `0bbcf6f4…`，runner SHA256 `bef26bcd…`（详见同目录 [RETEST-5](../A1-READ/RETEST-5.md)）。
+Arch x86_64 容器，Xvfb 1000 × 850（`:88`）+ Openbox，GTK X11，Mesa 软件 OpenGL；不联网，不挂宿主显示或音频，使用私有 HOME/XDG、D-Bus 与 keyring。候选为 v4 候选 B：`fqapp 1.0.207-1`，包 SHA256 `062e9f10…`，应用 AOT SHA256 `0bbcf6f4…`，runner SHA256 `bef26bcd…`（详见同目录 [RETEST-5](../A1-READ/RETEST-5.md)）。候选基线 `b615c05d` 已包含 PR #419 的同进程重连修复（本地 `git merge-base --is-ancestor 59426e5a b615c05d` 返回 0）。
 
 应用 PID 73 于 18:48:08 启动，19:15 仍在同一 PID 上，`/proc/73/exe` 指向 `/usr/lib/fqapp/fqapp`。[进程与包身份](process.txt)
 
