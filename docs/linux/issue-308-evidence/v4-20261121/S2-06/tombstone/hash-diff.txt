@@ -1,0 +1,6 @@
+~   3 9dabecfd2068b2c169a25f8fe3595a01668f1b52064cf47257c3bd1a39de4b65  ai_feedback_chapter_v1_enc.hive
+     → 5e83055baf5f511225c0a339500c57d85378e0364d9137d8c904f625d5aece5e  ai_feedback_chapter_v1_enc.hive
+~  27 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  shelf_groups_v1_enc.hive
+     → 00e3921a415d726d7c8e7ecd924143f4c148f6f81018d07b367d33bf85271903  shelf_groups_v1_enc.hive
+
+恢复后清单与导出/重启/关窗后清单：diff identical（28/28 行一致）。

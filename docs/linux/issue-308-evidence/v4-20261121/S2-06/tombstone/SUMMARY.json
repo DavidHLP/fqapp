@@ -1,0 +1,88 @@
+{
+  "check": "S2-06 group tombstone restore",
+  "verdict": "verified",
+  "scope": "same-id group deleted after export, old backup restored into same profile, isolated X11, synthetic library",
+  "package": {
+    "name": "fqapp",
+    "version": "1.0.207-1",
+    "source": "ddbe1931",
+    "container": "fqapp-308-s308lock"
+  },
+  "environment": {
+    "display": "Xvfb :88 1000x850, Openbox, GTK X11, Mesa software OpenGL",
+    "window": "998x720 at (1,24)",
+    "network": false,
+    "audio": false,
+    "profile": "/task/private/home"
+  },
+  "group": {
+    "id": "gmx3xne5j-iv2b02mv4o65",
+    "name": "S2-06 Tombstone"
+  },
+  "backupBeforeDelete": {
+    "path": "/task/private/s206-tombstone-backup.json",
+    "bytes": 22595,
+    "sha256": "cb9937f63b116c11a78629e60824dbfe8fe0b2129a85da6c5107209eb89db653",
+    "groups": 1,
+    "assignments": 0,
+    "shelf": 102,
+    "history": 51,
+    "watched": 0,
+    "excludedLocalRecords": 2,
+    "groupRecord": {
+      "id": "gmx3xne5j-iv2b02mv4o65",
+      "name": "S2-06 Tombstone",
+      "deleted": false
+    }
+  },
+  "restoreResult": {
+    "addedShelf": 0,
+    "addedHistory": 0,
+    "addedEpisodes": 0,
+    "addedGroups": 0,
+    "addedAssignments": 0,
+    "retainedShelfHistory": 153,
+    "ai": "2 chapter feedback entries"
+  },
+  "backupAfterDelete": {
+    "path": "/task/private/s206-tombstone-after.json",
+    "bytes": 22469,
+    "sha256": "a36f5c710b56a70c2c54f8c758c49fe23fe86f281c6d360d210b5c54ad4cbebe",
+    "hasGroupsField": false,
+    "shelf": 102,
+    "history": 51
+  },
+  "hive": {
+    "count": 28,
+    "changedFromBaseline": [
+      "ai_feedback_chapter_v1_enc.hive",
+      "shelf_groups_v1_enc.hive"
+    ],
+    "shelfGroups": {
+      "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "afterCreate": "674e2c617628e4fb90aa8ecf44754fcb0e71291c19d61a7f35f563bc4991a399",
+      "afterDelete": "00e3921a415d726d7c8e7ecd924143f4c148f6f81018d07b367d33bf85271903",
+      "afterRestore": "00e3921a415d726d7c8e7ecd924143f4c148f6f81018d07b367d33bf85271903",
+      "afterRestartAndClose": "00e3921a415d726d7c8e7ecd924143f4c148f6f81018d07b367d33bf85271903"
+    },
+    "postRestoreEqualsPostClose": true
+  },
+  "nextLaunch": {
+    "pid": 26231,
+    "shelfBooks": 3,
+    "categoryListHasDeletedGroup": false
+  },
+  "close": {
+    "method": "titlebar close button",
+    "exitCode": 0,
+    "windowGone": true,
+    "liveProductProcess": false,
+    "newCoreFiles": []
+  },
+  "limitations": [
+    "Only same-id same-name group revival was tested.",
+    "A backup from another device with a different id but the same name is treated as a new missing group by the current merge semantics; not tested.",
+    "No physical Wayland/GPU, real user data, real conflicts, or audio session.",
+    "S2-06 remains partially verified; whole-book/per-book TXT still pending."
+  ]
+}
