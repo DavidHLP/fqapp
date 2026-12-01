@@ -512,3 +512,19 @@ PR419基线同步最终核对：774c7c53相对上游15d31281全部检查SUCCESS�
 在组合修复包 `fqapp 1.0.207-1`（源码 `ddbe1931`，含 #530/#533）上验证了同 ID 分组删除后旧备份不复活：新建 `S2-06 Tombstone` 并导出 22,595 B 备份（1 分组、0 归属）；通过分类弹层垃圾桶和应用确认框删除，`shelf_groups` 写入 `deleted:true`；恢复同一旧备份后界面报告新增 0 收藏 / 0 进度 / 0 已看 / **0 分组（0 归属）**，分类列表无该组；删除后新导出的 22,469 B 备份顶层无 `groups` 字段；同 profile 重启后书架 3 本、33%/50%/2 章 3 章，分类列表仍无该组。
 
 28 个 `*.hive` 仅 `shelf_groups_v1_enc.hive`（建组→墓碑）与 `ai_feedback_chapter_v1_enc.hive`（恢复 2 章反馈）变化；导出、重启、关窗后与恢复后清单完全一致。标题栏关窗 `exit=0`，窗口消失、无存活产品进程、无新 core。边界：只验证同 id、同名组；不同 id 的同名组按“填补缺失”语义会作为新组导入，未测；整书/按书 TXT、真实冲突、物理桌面仍未验。证据提交 `de8161b1`，[TOMBSTONE.md](issue-308-evidence/v4-20261121/S2-06/tombstone/TOMBSTONE.md)，[Issue 评论](https://github.com/ch6vip/novel-sound/issues/308#issuecomment-7296185963)。S2-06 仍为部分 verified，#308 保持 OPEN。
+
+### v4 S2-06 按书 AI 导出 pending-only 修复（2026-11-30 PST）
+
+C-only 修复后继续审计同一方法，发现第二缺口：`capture(bookId:)` 会带出 `pendingBindings()` 对应的待绑定资产，但 `bookIdsWithAssets()` 只扫描 `allBookOverrides` 与聊天/反馈等存储，未扫描待绑定绑定，因此只有待绑定资产、既无提示词也无聊天记录的书不会出现在按书导出列表。这是 `19bfb26` 未覆盖的同根因分支。
+
+修复在 `lib/services/ai_reading/ai_backup.dart` 的 `bookIdsWithAssets()` 中补一轮 `pendingBindings()` 的 `aggregate.bookId` 收集。回归 `test/ai_reading/ai_backup_book_ids_test.dart` 新增“仅待绑定资产的书”用例：修复前实际返回 `['prompt-only-book']`（缺 `pending-only-book`），修复后该文件 2 项全部通过。`dart analyze` 两文件无问题，`dart format --set-exit-if-changed` 通过。修复提交 `663add61`，PR [#533](https://github.com/ch6vip/novel-sound/pull/533) 标题/描述已扩展为覆盖两类漏列。
+
+边界：本修复只有单元回归与静态检查；未在 `663add61` 新 head 上重建 Arch 包做 UI 复验，C-only 的 UI 证据仍对应 `ddbe1931`/`19bfb26`。待绑定资产的完整导出/导入往返未做产品级验证。
+
+### 两个修复 PR 的最终 CI 状态（2026-11-30 PST）
+
+PR [#530](https://github.com/ch6vip/novel-sound/pull/530)（Linux 关窗退出修复）head `bd5273d`，8 项检查全部通过（apk、arch、format、build-windows、macOS x64/arm64、dart-gate、history guard），`MERGEABLE`，非 draft，无评审。早先一次 history guard run 为 CANCELLED，已被 22:55 的成功 run 取代。
+
+PR [#533](https://github.com/ch6vip/novel-sound/pull/533)（按书 AI 导出漏列修复）head `663add61`，8 项检查全部通过，其中 macOS x64 用时 19m49s、arm64 11m28s、arch 11m27s，`MERGEABLE`，非 draft，无评审。
+
+两者均 OPEN，当前账号对上游仅 READ，无法合并；#308 保持 OPEN。整书/按书 TXT、A2 人耳、A3 活跃 MPRIS、S3-02 物理锁屏/挂起及 S4 发行范围仍为 unable-to-verify 或维护者决定。
