@@ -506,3 +506,9 @@ PR419基线同步最终核对：774c7c53相对上游15d31281全部检查SUCCESS�
 完整包复验使用 `ddbe1931`（`bd5273df` + `19bfb26`，含 #530），[Arch run 46533638016](https://github.com/DavidHLP/fqapp/actions/runs/46533638016)。包 `fqapp 1.0.207-1` SHA256 `824211bb…`，AOT `5820dc82…`。干净容器 `fqapp-308-pkgcheck` 中 `pacman -U` exit 0；受验 UI 容器沿用 `CapDrop=ALL`，按包内同一 `usr` 树展开，文件清单 229/229 无差异，AOT 哈希一致。产品结果：C-only 恢复后列表出现 `s206-ai-book-c`；导出文件 AI 段只有 `promptState.books["s206-ai-book-c"] = "C-only book prompt"`，其余 AI 段为空；全新 profile 导入该文件后按书列表仍只列 C；两次标题栏关闭 106/107 ms，launcher 均记录 `child … exit 0`，无 core。第二次日志有 GTK/OpenGL 警告但无 abort。
 
 证据：[AI-EXPORT.md](issue-308-evidence/v4-20261121/S2-06/ai-export/AI-EXPORT.md)，公开提交 `90ce118c`，[Issue 评论](https://github.com/ch6vip/novel-sound/issues/308#issuecomment-7295369455)。边界仍为隔离 X11/Openbox、软件渲染、合成数据、无网络/音频；#530 与 #533 均未合并，#308 保持 OPEN。
+
+### v4 S2-06 分组 tombstone 复验（2026-11-30 PST）
+
+在组合修复包 `fqapp 1.0.207-1`（源码 `ddbe1931`，含 #530/#533）上验证了同 ID 分组删除后旧备份不复活：新建 `S2-06 Tombstone` 并导出 22,595 B 备份（1 分组、0 归属）；通过分类弹层垃圾桶和应用确认框删除，`shelf_groups` 写入 `deleted:true`；恢复同一旧备份后界面报告新增 0 收藏 / 0 进度 / 0 已看 / **0 分组（0 归属）**，分类列表无该组；删除后新导出的 22,469 B 备份顶层无 `groups` 字段；同 profile 重启后书架 3 本、33%/50%/2 章 3 章，分类列表仍无该组。
+
+28 个 `*.hive` 仅 `shelf_groups_v1_enc.hive`（建组→墓碑）与 `ai_feedback_chapter_v1_enc.hive`（恢复 2 章反馈）变化；导出、重启、关窗后与恢复后清单完全一致。标题栏关窗 `exit=0`，窗口消失、无存活产品进程、无新 core。边界：只验证同 id、同名组；不同 id 的同名组按“填补缺失”语义会作为新组导入，未测；整书/按书 TXT、真实冲突、物理桌面仍未验。证据提交 `de8161b1`，[TOMBSTONE.md](issue-308-evidence/v4-20261121/S2-06/tombstone/TOMBSTONE.md)，[Issue 评论](https://github.com/ch6vip/novel-sound/issues/308#issuecomment-7296185963)。S2-06 仍为部分 verified，#308 保持 OPEN。
