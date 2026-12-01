@@ -528,3 +528,11 @@ PR [#530](https://github.com/ch6vip/novel-sound/pull/530)（Linux 关窗退出�
 PR [#533](https://github.com/ch6vip/novel-sound/pull/533)（按书 AI 导出漏列修复）head `663add61`，8 项检查全部通过，其中 macOS x64 用时 19m49s、arm64 11m28s、arch 11m27s，`MERGEABLE`，非 draft，无评审。
 
 两者均 OPEN，当前账号对上游仅 READ，无法合并；#308 保持 OPEN。整书/按书 TXT、A2 人耳、A3 活跃 MPRIS、S3-02 物理锁屏/挂起及 S4 发行范围仍为 unable-to-verify 或维护者决定。
+
+### `bd5273d` 完整包 A1 关窗独立复测（2026-11-30 PST）
+
+对本轮 CI 全绿的 PR #530 head `bd5273d` 用其 Arch 产物（merge 源码 `360aaa63`，包 SHA256 `062e9f10…`，AOT `0bbcf6f4…`）做了一次独立于既有 RETEST-5 的复测：在干净容器中 `pacman -U`（229 文件、0 变化），确认安装后的 runner 反汇编调用 `_exit@plt`、包内 `main.cc` 含 `_exit(status)`。全新私有 profile 下完成 GTK 导入三章 TXT、目录「共 3 章」、第二章正文与「全书 33.3%」。
+
+三次第二章标题栏关闭窗口/进程均在 103.0–103.4 ms 内消失，launcher 依次记录 `child 68/2461/2625 exit 0`，按宿主 PID（158948/174394/176707）查询 `coredumpctl` 均无记录。两次同 profile 重启读回书架 2/3、第二章正文与 33.3%。数值与既有 20 次结果（103.1–103.8 ms）一致。证据提交 `ed190dfe`（`evidence/issue-308-v4-x11`）：`docs/linux/issue-308-evidence/v4-20261121/A1-READ/RETEST-BD5273D/REPORT.md`。
+
+环境注记：该 Xvfb 会话引擎报告 1280×720 而 GTK 视图为 998×720，底部 dock 命中区比绘制位置低约 41 px；标题栏、内容区与阅读器底栏输入正常，此偏移不计入产品结论。边界仍为隔离 X11/Openbox、软件渲染、合成数据、无网络/音频；A2/A3/A4 与物理桌面另验，#530/#533 未合并，#308 保持 OPEN。
