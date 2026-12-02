@@ -545,3 +545,4 @@ PR [#533](https://github.com/ch6vip/novel-sound/pull/533)（按书 AI 导出漏�
 
 #533 `663add61` 被判定可直接合；复核中的 `local_*` 提示词孤儿、AI 存储不可用的提示混淆、空串提示词、测试隔离与裸 id 标签记入新 issue #543，本 PR 未扩大 diff。两个 PR 仍因上游 READ 权限无法由本账号合并，#308 保持 OPEN。
 补充：维护者随后把参考分支更新为 `2a923795`（在上版基础上增加 `FQAPP_CLEAN_EXIT=1` 恢复普通退出的 bisect 逃生阀）。`fflush(nullptr)` 已在 `5bb9509e`，本轮只取增量，提交 `89ada5ce`；head 现为 `89ada5ce`，`mergeable`，8 项 CI 重跑中。`FQAPP_CLEAN_EXIT` 仅编译验证，未在实包上执行。
+`89ada5ce` 的 8 项 CI 已全部通过（apk、arch、format、build-windows、macOS x64/arm64、dart-gate、history guard），PR `mergeable`、无未解决评审线程。两个阻塞项已由维护者复核确认采纳；#533 `663add61` 判定可直接合。两者仍待上游合并，#308 保持 OPEN。
