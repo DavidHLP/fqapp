@@ -536,3 +536,11 @@ PR [#533](https://github.com/ch6vip/novel-sound/pull/533)（按书 AI 导出漏�
 三次第二章标题栏关闭窗口/进程均在 103.0–103.4 ms 内消失，launcher 依次记录 `child 68/2461/2625 exit 0`，按宿主 PID（158948/174394/176707）查询 `coredumpctl` 均无记录。两次同 profile 重启读回书架 2/3、第二章正文与 33.3%。数值与既有 20 次结果（103.1–103.8 ms）一致。证据提交 `ed190dfe`（`evidence/issue-308-v4-x11`）：`docs/linux/issue-308-evidence/v4-20261121/A1-READ/RETEST-BD5273D/REPORT.md`。
 
 环境注记：该 Xvfb 会话引擎报告 1280×720 而 GTK 视图为 998×720，底部 dock 命中区比绘制位置低约 41 px；标题栏、内容区与阅读器底栏输入正常，此偏移不计入产品结论。边界仍为隔离 X11/Openbox、软件渲染、合成数据、无网络/音频；A2/A3/A4 与物理桌面另验，#530/#533 未合并，#308 保持 OPEN。
+
+### 维护者复核：采纳 #530 关窗健壮性修复（2026-12-01 PST）
+
+上游维护者复核 #530 `bd5273df`，认可方向并指出两个合入前阻塞：退出请求「已受理但进程未退」会让关窗永久失效；重试会重跑已关闭存储的清理。采纳其 `review/530-close-robustness` 单提交 `ff951b7d`（cherry-pick 为 `4e9ddec6`），保留两项新回归（只重发退出请求；引擎回 exit 但进程存活时必须重试），并追加 `5bb9509e`：`localDataInitialization` 5s 超时、`main.cc` 在 `_exit` 前 `fflush(nullptr)`、保留关于跳过 `g_autoptr` 释放与未来退出入口范围的注释。
+
+本地 `flutter test --no-pub test/desktop_platform_test.dart` 26 项全过；`dart analyze` 两文件 0 issue；`dart format --set-exit-if-changed` 无改动。head 已推送 `5bb9509e`，等待新 head 的 8 项 CI。
+
+#533 `663add61` 被判定可直接合；复核中的 `local_*` 提示词孤儿、AI 存储不可用的提示混淆、空串提示词、测试隔离与裸 id 标签记入新 issue #543，本 PR 未扩大 diff。两个 PR 仍因上游 READ 权限无法由本账号合并，#308 保持 OPEN。
